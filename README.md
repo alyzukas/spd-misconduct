@@ -12,7 +12,7 @@ Instead of mapping crime committed by the public, the bulletin turns the lens on
 ### **Research Questions**
 | Question | How it was answered |
 | --- | --- |
-| Where is confirmed SPD misconduct happening? | Sustained allegations mapped by police beat; beats shaded by number of cases; top 5 beats boxed and zoomed | 
+| Where is confirmed SPD misconduct happening? | Sustained allegations mapped by police beat; <br> beats shaded by number of cases; top 5 beats boxed and zoomed | 
 | b | ...enter title | 
 | b | ...enter title | 
 | 10 | ...enter title | 
