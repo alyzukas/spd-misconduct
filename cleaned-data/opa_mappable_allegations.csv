@@ -1,0 +1,559 @@
+Case_Number,Allegation_ID,Beat,Allegation_Type,Discipline,Severity_Level,Confirmation,Occurred_Date,Year,Resigned_Retired,Category,Has_Beat,On_Map
+2018OPA-0308,23686-46023-26949-2321-15216,K2,Bias-free Policing,Oral Reprimand,1.0,Sustained,2018-03-31,2018.0,False,Bias & stops,True,True
+2015OPA-1586,8031-19279-9733-882-6283,M3,Professionalism,Suspension Without Pay,3.0,Sustained,2015-10-19,2015.0,False,Professionalism,True,True
+2016OPA-1338,13396-29883-15987-1575-9851,O2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-06-06,2015.0,False,Procedural,True,True
+2017OPA-1059,17745-37942-21266-2121-13502,D3,Force - Use,Termination,4.0,Sustained,2017-10-08,2017.0,False,Use of force,True,True
+2017OPA-0824,16844-36191-19689-505-12503,M3,Professionalism,Written Reprimand,2.0,Sustained,2017-08-02,2017.0,False,Professionalism,True,True
+OPA2014-0731,2589-6386--1-774-356,L3,Force - Reporting,Oral Reprimand,1.0,Sustained,2014-07-12,2014.0,False,Use of force,True,True
+2017OPA-1059,17745-37942--1-2121-812,D3,Force - Use,Termination,4.0,Sustained,2017-10-08,2017.0,False,Use of force,True,True
+2018OPA-0072,19204-40533-22629-2121-9851,K2,Administrative Procedures and Requirements,Written Reprimand,2.0,Sustained,2017-09-28,2017.0,False,Procedural,True,True
+2015OPA-1389,7469-17915-9002-1844-5782,E2,Property and Evidence,Oral Reprimand,1.0,Sustained,2015-05-03,2015.0,False,Procedural,True,True
+2017OPA-1091,17861-38181-20869-624-13256,K1,Performance of Duty,Oral Reprimand,1.0,Sustained,2017-10-18,2017.0,False,Procedural,True,True
+2017OPA-0318,15035-32934--1-828-260,N3,Supervisory Responsibility,Oral Reprimand,1.0,Sustained,2017-03-15,2017.0,False,Procedural,True,True
+2017OPA-0096,14276-31471--1-264-1490,M3,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2017-01-25,2017.0,False,Procedural,True,True
+2017OPA-1080,17724-37898-21244-2172-9851,E2,Professionalism,Written Reprimand,2.0,Sustained,2017-10-08,2017.0,False,Professionalism,True,True
+2018OPA-0238,22361-44452--1-1167-656,99,Force - Use,Suspension Without Pay,3.0,Sustained,2018-03-13,2018.0,False,Use of force,True,True
+2017OPA-1289,18752-40285-21923-1137-13941,Q1,Supervisory Responsibility,Oral Reprimand,1.0,Sustained,2017-12-13,2017.0,False,Procedural,True,True
+2017OPA-0813,16807-36121-19648-1089-2890,E2,"Stops, Detentions and Arrests",Oral Reprimand,1.0,Sustained,2017-07-01,2017.0,False,Bias & stops,True,True
+2018OPA-0245,22479-44612--1-576-656,Q3,Force - Investigation,Suspension Without Pay,3.0,Sustained,2018-03-05,2018.0,False,Use of force,True,True
+2017OPA-1030,17643-38221--1-1914-1672,K2,Force - Reporting,Written Reprimand,2.0,Sustained,2017-09-28,2017.0,False,Use of force,True,True
+2017OPA-0568,15945-34891-18513-1725-3992,M1,Investigations and Reports,Suspension Without Pay,3.0,Sustained,2017-06-05,2017.0,False,Procedural,True,True
+2015OPA-1638,8251-19828--1-769-674,B2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-10-17,2015.0,False,Procedural,True,True
+2017OPA-0634,16229-35077-18939-1336-11979,K2,Professionalism,Suspension Without Pay,3.0,Sustained,2017-06-26,2017.0,False,Professionalism,True,True
+2018OPA-0479Prop,27102-52354-30320-637-15780,U1,Force - Investigation,Oral Reprimand,1.0,Sustained,2018-05-25,2018.0,False,Use of force,True,True
+2015OPA-1389,7469-17917-9002-1867-5782,E2,Video and Audio Recording,No Discipline,0.0,Sustained,2015-05-03,2015.0,False,Procedural,True,True
+2018OPA-0059,19170-40479-22653-1106-14297,M2,Professionalism,Written Reprimand,2.0,Sustained,2018-01-15,2018.0,False,Professionalism,True,True
+2016OPA-0529,10909-25280--1-880-1399,S2,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2016-05-16,2016.0,False,Procedural,True,True
+2017OPA-0171,14489-31842--1-204-826,D2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2017-01-30,2017.0,False,Procedural,True,True
+OPA2014-0476,1061-2710-1528-313-1068,U2,Courtesy and Demeanor,Written Reprimand,2.0,Sustained,2014-09-06,2014.0,False,Professionalism,True,True
+OPA2014-0580,2027-5091-3039-452-1808,D2,Investigations and Reports,Suspension Without Pay,3.0,Sustained,2014-10-12,2014.0,False,Procedural,True,True
+2015OPA-0778,5406-13453--1-197-2398,D1,Force - Use,Retired Prior to Proposed DAR - Discipline,,Sustained,2015-03-19,2015.0,True,Use of force,True,True
+2017OPA-1010,17553-37564-20595-1876-9851,E2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-07-28,2016.0,False,Procedural,True,True
+2017OPA-0315,15045-32938-17615-1658-9851,N3,Force - Use,Oral Reprimand,1.0,Sustained,2017-03-30,2017.0,False,Use of force,True,True
+2016OPA-1531,13960-30959-16456-1170-10569,O3,Video and Audio Recording,Suspension Without Pay,3.0,Sustained,2016-12-09,2016.0,False,Procedural,True,True
+2016OPA-0439,10627-24668-12677-1639-8213,F3,Professionalism,Suspension Without Pay,3.0,Sustained,2016-04-24,2016.0,False,Professionalism,True,True
+OPA2014-0780,2716-7614-3993-1801-2472,R2,Property and Evidence,No Discipline,0.0,Sustained,2014-06-29,2014.0,False,Procedural,True,True
+2018OPA-0479Prop,27102-50240-30320-4746-15780,U1,Force - Use,Written Reprimand,2.0,Sustained,2018-05-25,2018.0,False,Use of force,True,True
+OPA2014-0770,2695-6730--1-350-1613,E2,Integrity and Ethics,Retired in Lieu of Termination,,Sustained,2014-12-02,2014.0,True,Integrity & law,True,True
+2017OPA-0526,15759-34248--1-2143-813,R2,Force - Reporting,Written Reprimand,2.0,Sustained,2017-05-23,2017.0,False,Use of force,True,True
+2018OPA-0059,19170-40479-29641-1106-15659,M2,Professionalism,Written Reprimand,2.0,Sustained,2018-01-15,2018.0,False,Professionalism,True,True
+2017OPA-1289,18752-40285-21958-1137-13904,Q1,Supervisory Responsibility,Oral Reprimand,1.0,Sustained,2017-12-13,2017.0,False,Procedural,True,True
+2015OPA-1585,8048-21142-9746-953-6293,G3,Investigations and Reports,Oral Reprimand,1.0,Sustained,2015-09-08,2015.0,False,Procedural,True,True
+2017OPA-0685,16350-35510-19068-113-12076,S2,Force - Investigation,Oral Reprimand,1.0,Sustained,2017-07-06,2017.0,False,Use of force,True,True
+OPA2014-0377,799-1917-1116-1195-818,O3,Discretion and Authority,Termination,4.0,Sustained,2014-08-04,2014.0,False,Professionalism,True,True
+2015OPA-1393,7553-18058--1-707-1742,D2,Force - Use,Suspension Without Pay,3.0,Sustained,2015-09-13,2015.0,False,Use of force,True,True
+2018OPA-0919,33855-58336-36881-1793-2830,C2,Professionalism,Oral Reprimand,1.0,Sustained,2018-09-13,2018.0,False,Professionalism,True,True
+2017OPA-0016,13993-31000-16482-492-9851,W1,Bias-free Policing,Written Reprimand,2.0,Sustained,2017-01-05,2017.0,False,Bias & stops,True,True
+2018OPA-0278,23160-45405-26414-1800-9851,K1,Obedience to Orders,Resigned Prior to Proposed DAR - Discipline,,Sustained,2018-03-28,2018.0,True,Procedural,True,True
+2017OPA-0909,17186-36882--1-1776-812,U1,Force - Use,Written Reprimand,2.0,Sustained,2017-09-03,2017.0,False,Use of force,True,True
+2015OPA-1648,8412-20054-10035-91-6436,O1,"Training, Qualification and Certification",Oral Reprimand,1.0,Sustained,2015-11-10,2015.0,False,Procedural,True,True
+2017OPA-0718,16474-35547--1-788-1010,Q1,Video and Audio Recording,Retired Prior to Proposed DAR - Discipline,,Sustained,2017-07-10,2017.0,True,Procedural,True,True
+2018OPA-0245,22479-44602--1-927-656,Q3,Conformance to Law,Suspension Without Pay,3.0,Sustained,2018-03-05,2018.0,False,Integrity & law,True,True
+2015OPA-1900,8977-21143-10637-145-4684,E3,Video and Audio Recording,No Discipline,0.0,Sustained,2015-06-12,2015.0,False,Procedural,True,True
+2017OPA-0609,16120-34828--1-2123-812,U3,Equipment and Uniform,Suspension Without Pay,3.0,Sustained,2017-06-18,2017.0,False,Procedural,True,True
+2017OPA-0820,16833-36788-20156-940-9851,K3,"Stops, Detentions and Arrests",Oral Reprimand,1.0,Sustained,2017-06-25,2017.0,False,Bias & stops,True,True
+2017OPA-0332,15093-33053-17658-1649-5787,J2,Investigations and Reports,Written Reprimand,2.0,Sustained,2017-03-31,2017.0,False,Procedural,True,True
+2016OPA-1295,13207-29538--1-1193-368,W3,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2016-10-23,2016.0,False,Procedural,True,True
+2017OPA-0962,17384-37347-20567-2400-13089,K1,Investigations and Reports,Oral Reprimand,1.0,Sustained,2017-09-12,2017.0,False,Procedural,True,True
+2018OPA-0950,34729-59457--1-2157-405,W3,Professionalism,Suspension Without Pay,3.0,Sustained,2018-09-10,2018.0,False,Professionalism,True,True
+2015OPA-1859,8843-20920--1-1581-2398,E3,Force - Use,Suspension Without Pay,3.0,Sustained,2015-10-29,2015.0,False,Use of force,True,True
+2017OPA-1125,18000-38525-21048-1796-13381,O1,Vehicle Operation,Oral Reprimand,1.0,Sustained,2017-10-30,2017.0,False,Procedural,True,True
+2017OPA-0223,14638-32686-17200-2109-11003,M1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2017-02-28,2017.0,False,Procedural,True,True
+2017OPA-0700,16451-35520--1-441-2085,O1,"Training, Qualification and Certification",Oral Reprimand,1.0,Sustained,2017-03-29,2017.0,False,Procedural,True,True
+2017OPA-0550,15858-34413-18516-2197-11729,G1,Force - Reporting,Oral Reprimand,1.0,Sustained,2017-05-25,2017.0,False,Use of force,True,True
+2018OPA-0834,32639-56907-35704-2157-16753,F2,Force - Use,Suspension Without Pay,3.0,Sustained,2018-08-23,2018.0,False,Use of force,True,True
+2015OPA-1496,7847-18800--1-1263-294,D2,Professionalism,Written Reprimand,2.0,Sustained,2015-10-04,2015.0,False,Professionalism,True,True
+2016OPA-1374,13478-30037--1-1147-948,N3,Property and Evidence,No Discipline,0.0,Sustained,2016-11-18,2016.0,False,Procedural,True,True
+2015OPA-0160,3650-9797-5212-149-3277,E2,Bias-free Policing,No Discipline,0.0,Sustained,2014-09-04,2014.0,False,Bias & stops,True,True
+2017OPA-0550,15858-34416-18516-2115-11729,G1,Force - Reporting,Suspension Without Pay,3.0,Sustained,2017-05-25,2017.0,False,Use of force,True,True
+2017OPA-1101,17936-38331-20944-2121-9851,Q1,Vehicle Operation,Suspension Without Pay,3.0,Sustained,2017-10-07,2017.0,False,Procedural,True,True
+2016OPA-0112,9586-22539--1-303-674,L1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-01-17,2016.0,False,Procedural,True,True
+2015OPA-1436,7628-18259--1-186-1810,D2,Obedience to Orders,Retired Prior to Proposed DAR - Discipline,,Sustained,2015-09-18,2015.0,True,Procedural,True,True
+2017OPA-0567,15937-34861-18505-2131-7347,B1,Bias - Reporting,No Discipline,0.0,Sustained,2017-06-06,2017.0,False,Bias & stops,True,True
+2016OPA-0396,10507-24441--1-969-2398,L1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-01-17,2016.0,False,Procedural,True,True
+2017OPA-0820,16833-36788-19674-940-12492,K3,"Stops, Detentions and Arrests",Oral Reprimand,1.0,Sustained,2017-06-25,2017.0,False,Bias & stops,True,True
+2017OPA-0708,16467-35535-19209-8046-9851,C1,Bias-free Policing,Written Reprimand,2.0,Sustained,2017-06-29,2017.0,False,Bias & stops,True,True
+2017OPA-0667,16358-35327--1-2241-1315,O1,"Stops, Detentions and Arrests",Oral Reprimand,1.0,Sustained,2017-07-02,2017.0,False,Bias & stops,True,True
+2018OPA-0396,25701-48517-30689-1783-9851,S2,Professionalism,Oral Reprimand,1.0,Sustained,2018-05-05,2018.0,False,Professionalism,True,True
+2015OPA-1673,8444-20117-10068-453-6436,O1,"Training, Qualification and Certification",No Discipline,0.0,Sustained,2015-11-10,2015.0,False,Procedural,True,True
+2015OPA-0086,3440-9496-4887-1542-3037,D3,Force - Use,Oral Reprimand,1.0,Sustained,2015-01-19,2015.0,False,Use of force,True,True
+2016OPA-1374,13478-30037--1-1147-1246,N3,Property and Evidence,No Discipline,0.0,Sustained,2016-11-18,2016.0,False,Procedural,True,True
+2017OPA-1277,18574-39441-21777-2215-13862,N3,Professionalism,Written Reprimand,2.0,Sustained,2017-12-08,2017.0,False,Professionalism,True,True
+2018OPA-0638,30064-53758--1-1047-1630,M2,Professionalism,Suspension Without Pay,3.0,Sustained,2018-07-09,2018.0,False,Professionalism,True,True
+2018OPA-1133,38205-63489-40906-2188-14744,U3,Discretion and Authority,Written Reprimand,2.0,Sustained,2018-11-25,2018.0,False,Professionalism,True,True
+OPA2014-0089,123-134--1-832-1563,F1,Conformance to Law,Suspension Without Pay,3.0,Sustained,2014-04-04,2014.0,False,Integrity & law,True,True
+2019OPA-0030,39848-65451-42537-1886-9851,K1,Integrity and Ethics,Termination,4.0,Sustained,2017-04-20,2017.0,False,Integrity & law,True,True
+2016OPA-0520,10925-25300--1-1186-626,S3,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2016-05-12,2016.0,False,Procedural,True,True
+2015OPA-1643,8407-20049-10023-291-6436,O1,"Training, Qualification and Certification",Oral Reprimand,1.0,Sustained,2015-11-10,2015.0,False,Procedural,True,True
+2016OPA-0438,10637-24683-12688-859-4684,O1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-03-17,2016.0,False,Procedural,True,True
+2018OPA-0950,34729-59458--1-1639-1862,W3,Discretion and Authority,Suspension Without Pay,3.0,Sustained,2018-09-10,2018.0,False,Professionalism,True,True
+2018OPA-0326,24087-46534-27338-2436-15287,F1,Tickets and Traffic Contact Reports,Oral Reprimand,1.0,Sustained,2018-04-11,2018.0,False,Bias & stops,True,True
+2015OPA-1389,7469-17916-9002-1552-5782,E2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-05-03,2015.0,False,Procedural,True,True
+2017OPA-0225,14666-32093-17229-2140-9851,L1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2017-01-30,2017.0,False,Procedural,True,True
+2018OPA-0059,19170-40479-22616-1106-14282,M2,Professionalism,Written Reprimand,2.0,Sustained,2018-01-15,2018.0,False,Professionalism,True,True
+2015OPA-0117,3557-9437-5035-855-3131,E2,Bias-free Policing,Termination,4.0,Sustained,2014-07-09,2014.0,False,Bias & stops,True,True
+2017OPA-0372,15195-33277-17771-1847-11135,K2,Bias-free Policing,Written Reprimand,2.0,Sustained,2017-03-19,2017.0,False,Bias & stops,True,True
+2016OPA-0518,10926-25303--1-1797-1301,F2,Conformance to Law,Suspension Without Pay,3.0,Sustained,2016-05-12,2016.0,False,Integrity & law,True,True
+2018OPA-0400,24956-47627--1-303-1859,M2,Force - Investigation,Written Reprimand,2.0,Sustained,2018-04-23,2018.0,False,Use of force,True,True
+2015OPA-0155,3593-9612--1-668-853,R1,Conformance to Law,Written Reprimand,2.0,Sustained,2015-01-29,2015.0,False,Integrity & law,True,True
+2018OPA-0059,19170-40479-22622-1106-14286,M2,Professionalism,Written Reprimand,2.0,Sustained,2018-01-15,2018.0,False,Professionalism,True,True
+2017OPA-1208,18186-38915-21357-1571-9851,K3,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2017-11-10,2017.0,False,Procedural,True,True
+2015OPA-1533,7984-19201--1-181-2398,E1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-05-31,2015.0,False,Procedural,True,True
+2018OPA-0919,33855-58336-36882-1793-17013,C2,Professionalism,Oral Reprimand,1.0,Sustained,2018-09-13,2018.0,False,Professionalism,True,True
+2016OPA-0806,11794-27041--1-816-294,C1,Professionalism,No Discipline,0.0,Sustained,2016-07-13,2016.0,False,Professionalism,True,True
+2017OPA-1030,17643-38648-20859-2102-13250,K2,Force - Reporting,Written Reprimand,2.0,Sustained,2017-09-28,2017.0,False,Use of force,True,True
+2015OPA-1426,7662-18335--1-346-1301,E1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-08-08,2015.0,False,Procedural,True,True
+2016OPA-1471,13766-30574-16250-551-10442,O2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-12-07,2016.0,False,Procedural,True,True
+2018OPA-0250,20660-42450--1-2175-1819,D3,Search and Seizure,Oral Reprimand,1.0,Sustained,2018-02-17,2018.0,False,Bias & stops,True,True
+2018OPA-0244,22474-44597-25776-1583-15010,B3,"Stops, Detentions and Arrests",Written Reprimand,2.0,Sustained,2018-03-16,2018.0,False,Bias & stops,True,True
+2018OPA-0950,34729-59456--1-2158-405,W3,Professionalism,Written Reprimand,2.0,Sustained,2018-09-10,2018.0,False,Professionalism,True,True
+OPA2014-0126,183-283--1-756-1651,Q2,Supervisory Responsibility,Written Reprimand,2.0,Sustained,2014-04-21,2014.0,False,Procedural,True,True
+2018OPA-0079,19276-40647--1-1862-303,E3,"Stops, Detentions and Arrests",Written Reprimand,2.0,Sustained,2018-01-14,2018.0,False,Bias & stops,True,True
+2018OPA-0950,34729-59458--1-1639-405,W3,Discretion and Authority,Suspension Without Pay,3.0,Sustained,2018-09-10,2018.0,False,Professionalism,True,True
+2018OPA-0950,34729-59455--1-2136-1862,W3,Discretion and Authority,Resigned Prior to Proposed DAR - Discipline,,Sustained,2018-09-10,2018.0,True,Professionalism,True,True
+2015OPA-0117,3557-9437-5035-855-3131,E2,Professionalism,Retired in Lieu of Termination,,Sustained,2014-07-09,2014.0,True,Professionalism,True,True
+OPA2014-0731,2589-6383-3817-72-431,L3,Force - Use,Suspension Without Pay,3.0,Sustained,2014-07-12,2014.0,False,Use of force,True,True
+2018OPA-0316,24024-46464--1-1109-473,R2,Force - Reporting,Written Reprimand,2.0,Sustained,2018-03-25,2018.0,False,Use of force,True,True
+2016OPA-1203,12874-28982--1-1167-1540,S2,Vehicle Operation,Written Reprimand,2.0,Sustained,2016-09-26,2016.0,False,Procedural,True,True
+2015OPA-1897,8972-21137--1-882-591,D2,Video and Audio Recording,Suspension Without Pay,3.0,Sustained,2015-12-15,2015.0,False,Procedural,True,True
+2017OPA-0898,17131-36927-20153-2200-12844,J1,Investigations and Reports,No Discipline,0.0,Sustained,2017-08-28,2017.0,False,Procedural,True,True
+2015OPA-1510,7912-19084--1-1839-615,N1,Performance of Duty,Resigned Prior to Proposed DAR - Discipline,,Sustained,2015-10-07,2015.0,True,Procedural,True,True
+2017OPA-0912,17185-36881--1-2201-523,F1,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2017-08-19,2017.0,False,Procedural,True,True
+2015OPA-1784,8500-20209-10147-853-4684,E1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-08-05,2015.0,False,Procedural,True,True
+2015OPA-0601,4852-12228-6593-1612-4213,U2,Investigations and Reports,Written Reprimand,2.0,Sustained,2015-04-29,2015.0,False,Procedural,True,True
+2017OPA-0153,14428-31719--1-1047-1630,Q1,Force - Reporting,Suspension Without Pay,3.0,Sustained,2017-01-23,2017.0,False,Use of force,True,True
+2016OPA-0147,9761-22877-11553-865-4684,F1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-10-22,2015.0,False,Procedural,True,True
+2015OPA-1249,6556-15981--1-1592-1550,O2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-08-14,2015.0,False,Procedural,True,True
+2016OPA-1412,13628-30329-16104-1567-9851,Q1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-11-08,2016.0,False,Procedural,True,True
+2017OPA-0550,15858-34416-19658-2115-9851,G1,Force - Reporting,Suspension Without Pay,3.0,Sustained,2017-05-25,2017.0,False,Use of force,True,True
+2017OPA-0962,17384-37344-20567-2183-13089,K1,Investigations and Reports,Oral Reprimand,1.0,Sustained,2017-09-12,2017.0,False,Procedural,True,True
+2018OPA-0638,30064-53758-33533-1047-16344,M2,Professionalism,Suspension Without Pay,3.0,Sustained,2018-07-09,2018.0,False,Professionalism,True,True
+2016OPA-0778,11690-26759--1-1851-879,K1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-06-07,2016.0,False,Procedural,True,True
+2015OPA-0082,3430-9045-5339-1538-3002,D3,Force - Use,Written Reprimand,2.0,Sustained,2015-01-19,2015.0,False,Use of force,True,True
+OPA2014-0233,343-511-351-1662-300,D3,Force - Use,Suspension Without Pay,3.0,Sustained,2014-06-25,2014.0,False,Use of force,True,True
+2018OPA-0063,19144-41826-22615-1067-8388,L3,Supervisory Responsibility,No Discipline,0.0,Sustained,2018-01-10,2018.0,False,Procedural,True,True
+2018OPA-0118,19559-42143-24079-2094-9851,S2,Professionalism,Oral Reprimand,1.0,Sustained,2018-01-30,2018.0,False,Professionalism,True,True
+2015OPA-1464,7752-18551--1-267-388,D1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-08-24,2015.0,False,Procedural,True,True
+2015OPA-0082,3430-9045-5017-1538-3060,D3,Force - Use,Written Reprimand,2.0,Sustained,2015-01-19,2015.0,False,Use of force,True,True
+2016OPA-1338,13396-30257-15987-1590-9851,O2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-06-06,2015.0,False,Procedural,True,True
+2015OPA-1510,7912-19084-9592-1839-6186,N1,Performance of Duty,Resigned Prior to Proposed DAR - Discipline,,Sustained,2015-10-07,2015.0,True,Procedural,True,True
+2016OPA-0341,10319-24067--1-263-1774,S1,Timekeeping and Payroll,Suspension Without Pay,3.0,Sustained,2016-03-27,2016.0,False,Procedural,True,True
+2017OPA-0980,17440-37374--1-1558-812,O1,Property and Evidence,Suspension Without Pay,3.0,Sustained,2016-08-08,2016.0,False,Procedural,True,True
+OPA2014-0307,580-1083--1-186-1749,M1,Courtesy and Demeanor,Written Reprimand,2.0,Sustained,2014-05-18,2014.0,False,Professionalism,True,True
+2017OPA-0153,14428-31719-17432-1047-9851,Q1,Force - Reporting,Suspension Without Pay,3.0,Sustained,2017-01-23,2017.0,False,Use of force,True,True
+2017OPA-0258,14782-32477--1-2142-1742,Q3,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2017-03-01,2017.0,False,Procedural,True,True
+2015OPA-1853,8834-21096-10502-1867-6787,N1,Investigations and Reports,Written Reprimand,2.0,Sustained,2015-11-29,2015.0,False,Procedural,True,True
+2015OPA-1082,6023-14796--1-576-1810,Q2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-07-01,2015.0,False,Procedural,True,True
+2016OPA-1397,13517-30129--1-1850-613,E2,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2016-11-20,2016.0,False,Procedural,True,True
+2017OPA-0154,14461-31778--1-663-1806,Q3,Force - Investigation,Written Reprimand,2.0,Sustained,2017-01-15,2017.0,False,Use of force,True,True
+2018OPA-0842,32885-57227--1-1584-909,F1,Professionalism,Terminated Prior to Proposed DAR - Discipline,4.0,Sustained,2018-08-26,2018.0,False,Professionalism,True,True
+2015OPA-0512,4604-11653-8930-1834-3927,M1,Video and Audio Recording,Resigned in Lieu of Termination,,Sustained,2015-03-30,2015.0,True,Procedural,True,True
+2015OPA-0086,3440-9496-5233-1542-3294,D3,Force - Use,Oral Reprimand,1.0,Sustained,2015-01-19,2015.0,False,Use of force,True,True
+2017OPA-1030,17643-38221-21117-1914-9851,K2,Force - Reporting,Written Reprimand,2.0,Sustained,2017-09-28,2017.0,False,Use of force,True,True
+2016OPA-1070,12533-28319--1-1560-826,E3,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-08-25,2016.0,False,Procedural,True,True
+2017OPA-1059,17745-37942-21250-2121-13491,D3,Force - Use,Termination,4.0,Sustained,2017-10-08,2017.0,False,Use of force,True,True
+2017OPA-0973,17407-37318-20449-672-9851,F2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2017-08-24,2017.0,False,Procedural,True,True
+2016OPA-0344,10318-24054--1-181-1742,U3,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-12-06,2015.0,False,Procedural,True,True
+2017OPA-1030,17643-38648-20680-2102-13141,K2,Force - Reporting,Written Reprimand,2.0,Sustained,2017-09-28,2017.0,False,Use of force,True,True
+2016OPA-0518,10926-25352-13036-1749-8280,F2,Property and Evidence,Suspension Without Pay,3.0,Sustained,2016-05-12,2016.0,False,Procedural,True,True
+2016OPA-1042,12405-28081--1-732-1021,K1,Information and Communications Systems,Suspension Without Pay,3.0,Sustained,2016-05-02,2016.0,False,Procedural,True,True
+2017OPA-0372,15195-33278-17771-1577-11135,K2,Bias-free Policing,Written Reprimand,2.0,Sustained,2017-03-19,2017.0,False,Bias & stops,True,True
+2015OPA-1806,8565-20328--1-188-2398,U3,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2015-09-28,2015.0,False,Procedural,True,True
+2016OPA-1162,12769-28796--1-311-324,W3,Conformance to Law,Suspension Without Pay,3.0,Sustained,2016-09-15,2016.0,False,Integrity & law,True,True
+2016OPA-0169,9792-22943--1-1580-966,U3,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-02-12,2016.0,False,Procedural,True,True
+2016OPA-1488,13810-33149-16301-1812-10204,E2,Property and Evidence,Oral Reprimand,1.0,Sustained,2016-12-14,2016.0,False,Procedural,True,True
+2016OPA-1470,13761-30563--1-1067-1582,U2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-11-26,2016.0,False,Procedural,True,True
+2016OPA-0218,9939-23316-11805-483-4684,W2,Administrative Procedures and Requirements,Written Reprimand,2.0,Sustained,2015-11-07,2015.0,False,Procedural,True,True
+2016OPA-0559,11026-25472--1-1240-583,S1,Investigations and Reports,Suspension Without Pay,3.0,Sustained,2016-05-23,2016.0,False,Procedural,True,True
+2018OPA-0950,34729-59457--1-2157-1862,W3,Professionalism,Suspension Without Pay,3.0,Sustained,2018-09-10,2018.0,False,Professionalism,True,True
+2017OPA-0463,15542-34278-18106-1758-11460,K3,Conformance to Law,Oral Reprimand,1.0,Sustained,2017-05-04,2017.0,False,Integrity & law,True,True
+2017OPA-0112,14378-31636-17258-1658-10755,U2,Force - Use,Suspension Without Pay,3.0,Sustained,2017-01-30,2017.0,False,Use of force,True,True
+2017OPA-1059,17745-37943--1-1562-812,D3,Force - Use,Termination,4.0,Sustained,2017-10-08,2017.0,False,Use of force,True,True
+2017OPA-0868,16997-36537--1-311-324,F1,Court Appearances,Suspension Without Pay,3.0,Sustained,2017-08-18,2017.0,False,Procedural,True,True
+2018OPA-0639,29650-53448--1-311-1406,W3,Video and Audio Recording,Suspension Without Pay,3.0,Sustained,2018-07-04,2018.0,False,Procedural,True,True
+2018OPA-0639,29650-53448-34037-311-9851,W3,Video and Audio Recording,Suspension Without Pay,3.0,Sustained,2018-07-04,2018.0,False,Procedural,True,True
+2018OPA-0238,22361-44452-38953-1167-14948,99,Force - Use,Suspension Without Pay,3.0,Sustained,2018-03-13,2018.0,False,Use of force,True,True
+2017OPA-0144,14464-31785-17037-1740-9851,Q1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-09-24,2016.0,False,Procedural,True,True
+2017OPA-0962,17384-37345-20436-2104-12997,K1,Investigations and Reports,Oral Reprimand,1.0,Sustained,2017-09-12,2017.0,False,Procedural,True,True
+2017OPA-0667,16358-35327-19263-2241-9851,O1,"Stops, Detentions and Arrests",Oral Reprimand,1.0,Sustained,2017-07-02,2017.0,False,Bias & stops,True,True
+2017OPA-0667,16358-35329--1-1804-1315,O1,"Stops, Detentions and Arrests",Oral Reprimand,1.0,Sustained,2017-07-02,2017.0,False,Bias & stops,True,True
+2018OPA-0488,27407-50623--1-756-1582,U2,Force - Use,Resigned Prior to Proposed DAR - Discipline,,Sustained,2018-05-06,2018.0,True,Use of force,True,True
+2018OPA-0316,24024-46461--1-880-473,R2,Professionalism,Suspension Without Pay,3.0,Sustained,2018-03-25,2018.0,False,Professionalism,True,True
+2017OPA-0761,16607-36334-19374-1747-12307,M1,Property and Evidence,Written Reprimand,2.0,Sustained,2017-03-26,2017.0,False,Procedural,True,True
+2018OPA-0783,32018-56178--1-1640-656,S3,Force - Use,Suspension Without Pay,3.0,Sustained,2018-08-11,2018.0,False,Use of force,True,True
+2016OPA-0664,11357-26075--1-854-1301,R1,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2016-06-10,2016.0,False,Procedural,True,True
+2017OPA-0962,17384-37345-20567-2104-13089,K1,Investigations and Reports,Oral Reprimand,1.0,Sustained,2017-09-12,2017.0,False,Procedural,True,True
+2018OPA-0783,32018-56178-37583-1640-16612,S3,Force - Use,Suspension Without Pay,3.0,Sustained,2018-08-11,2018.0,False,Use of force,True,True
+2015OPA-1083,6021-14793--1-186-399,Q2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-07-01,2015.0,False,Procedural,True,True
+2018OPA-0950,34729-59455--1-2136-405,W3,Discretion and Authority,Resigned Prior to Proposed DAR - Discipline,,Sustained,2018-09-10,2018.0,True,Professionalism,True,True
+2017OPA-0667,16358-35590-19263-1692-9851,O1,"Stops, Detentions and Arrests",Written Reprimand,2.0,Sustained,2017-07-02,2017.0,False,Bias & stops,True,True
+2017OPA-1179,17964-38464--1-1887-251,C1,Bias-free Policing,Oral Reprimand,1.0,Sustained,2017-10-27,2017.0,False,Bias & stops,True,True
+2015OPA-0195,3756-9816--1-1150-921,O1,Force - Use,Suspension Without Pay,3.0,Sustained,2015-01-03,2015.0,False,Use of force,True,True
+2018OPA-1133,38205-63488-40906-1776-14744,U3,Discretion and Authority,Written Reprimand,2.0,Sustained,2018-11-25,2018.0,False,Professionalism,True,True
+2017OPA-0259,14763-32429--1-267-388,K1,Force - Investigation,Suspension Without Pay,3.0,Sustained,2017-02-27,2017.0,False,Use of force,True,True
+2017OPA-0609,16120-34828-18761-2123-11714,U3,Equipment and Uniform,Suspension Without Pay,3.0,Sustained,2017-06-18,2017.0,False,Procedural,True,True
+2015OPA-1657,8429-20098-10051-263-6436,O1,"Training, Qualification and Certification",Suspension Without Pay,3.0,Sustained,2015-09-04,2015.0,False,Procedural,True,True
+2017OPA-0521,15733-34377-18304-1123-6645,S1,Bias-free Policing,Oral Reprimand,1.0,Sustained,2017-05-18,2017.0,False,Bias & stops,True,True
+2017OPA-0453,15509-33838-18331-145-9851,C1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-06-24,2016.0,False,Procedural,True,True
+2016OPA-0120,9659-22618--1-1821-405,E3,Video and Audio Recording,Resigned Prior to Proposed DAR - Discipline,,Sustained,2016-01-17,2016.0,True,Procedural,True,True
+2015OPA-1646,8410-20052-10033-155-6436,O1,"Training, Qualification and Certification",Written Reprimand,2.0,Sustained,2015-11-10,2015.0,False,Procedural,True,True
+2017OPA-0931,17263-36986-20292-1061-12919,U1,Investigations and Reports,Written Reprimand,2.0,Sustained,2017-08-18,2017.0,False,Procedural,True,True
+OPA2014-0780,2716-7614-3992-1801-2471,R2,Property and Evidence,No Discipline,0.0,Sustained,2014-06-29,2014.0,False,Procedural,True,True
+2017OPA-0602,16097-35414-18986-1768-12011,K3,Professionalism,No Discipline,0.0,Sustained,2017-06-24,2017.0,False,Professionalism,True,True
+2018OPA-0649,30329-54083-33465-2136-2243,W2,Bias - Reporting,Resigned Prior to Proposed DAR - Discipline,,Sustained,2018-07-06,2018.0,True,Bias & stops,True,True
+2018OPA-0341,24499-47136--1-1584--1,F2,Force - Use,Suspension Without Pay,3.0,Sustained,2018-04-13,2018.0,False,Use of force,True,True
+2015OPA-0082,3430-9046-4878-1634-3031,D3,Force - Use,Oral Reprimand,1.0,Sustained,2015-01-19,2015.0,False,Use of force,True,True
+2017OPA-1275,18668-39603-21845-492-13896,D3,Investigations and Reports,Written Reprimand,2.0,Sustained,2017-03-13,2017.0,False,Procedural,True,True
+2017OPA-0798,16684-36602--1-1599-898,G1,Force - Reporting,Written Reprimand,2.0,Sustained,2017-07-25,2017.0,False,Use of force,True,True
+2018OPA-1182,38892-64275--1-5077-1300,J2,Discretion and Authority,Resigned Prior to Proposed DAR - Discipline,,Sustained,2018-12-04,2018.0,True,Professionalism,True,True
+OPA2014-0663,2383-6168-3792-360-2336,R1,Discretion and Authority,Written Reprimand,2.0,Sustained,2014-10-24,2014.0,False,Professionalism,True,True
+2017OPA-0644,16246-35105--1-267-388,D2,Timekeeping and Payroll,Suspension Without Pay,3.0,Sustained,2017-06-07,2017.0,False,Procedural,True,True
+2017OPA-0751,16414-35767--1-828-1582,J1,Supervisory Responsibility,Written Reprimand,2.0,Sustained,2017-07-09,2017.0,False,Procedural,True,True
+2017OPA-1291,18770-39796--1-655-473,N2,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2017-09-29,2017.0,False,Procedural,True,True
+2015OPA-1878,8928-21060--1-1525-1301,K1,Integrity and Ethics,Resigned Prior to Proposed DAR - Termination,,Sustained,2015-11-17,2015.0,True,Integrity & law,True,True
+2018OPA-1037,36465-61462-39282-1110-9851,S3,Professionalism,Oral Reprimand,1.0,Sustained,2018-07-20,2018.0,False,Professionalism,True,True
+2017OPA-0813,16807-36121-20285-1089-12060,E2,"Stops, Detentions and Arrests",Oral Reprimand,1.0,Sustained,2017-07-01,2017.0,False,Bias & stops,True,True
+2017OPA-0040,14078-31528-16591-1850-9851,E1,Investigations and Reports,Written Reprimand,2.0,Sustained,2016-11-10,2016.0,False,Procedural,True,True
+2016OPA-1359,13452-30002--1-640-826,Q2,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2016-10-31,2016.0,False,Procedural,True,True
+2017OPA-0550,15858-34413--1-2197-303,G1,Force - Reporting,Oral Reprimand,1.0,Sustained,2017-05-25,2017.0,False,Use of force,True,True
+2016OPA-0879,11984-27338--1-1610-1582,J1,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2016-07-26,2016.0,False,Procedural,True,True
+OPA2014-0731,2589-6386--1-774-656,L3,Force - Reporting,Oral Reprimand,1.0,Sustained,2014-07-12,2014.0,False,Use of force,True,True
+2017OPA-0898,17131-36927-20151-2200-12842,J1,Investigations and Reports,No Discipline,0.0,Sustained,2017-08-28,2017.0,False,Procedural,True,True
+2017OPA-0153,14428-31718-17432-2017-9851,Q1,Force - Reporting,Written Reprimand,2.0,Sustained,2017-01-23,2017.0,False,Use of force,True,True
+2017OPA-0318,15035-32934-17945-828-9851,N3,Supervisory Responsibility,Oral Reprimand,1.0,Sustained,2017-03-15,2017.0,False,Procedural,True,True
+2017OPA-0153,14428-31718--1-2017-1630,Q1,Force - Reporting,Written Reprimand,2.0,Sustained,2017-01-23,2017.0,False,Use of force,True,True
+2017OPA-0550,15858-34413--1-2197-2398,G1,Force - Reporting,Oral Reprimand,1.0,Sustained,2017-05-25,2017.0,False,Use of force,True,True
+2017OPA-0982,17448-37398-20483-871-27,E2,Conformance to Law,Suspension Without Pay,3.0,Sustained,2017-01-18,2017.0,False,Integrity & law,True,True
+2017OPA-1030,17643-38221-20680-1914-13141,K2,Force - Reporting,Written Reprimand,2.0,Sustained,2017-09-28,2017.0,False,Use of force,True,True
+2018OPA-0422,26147-49063-31338-1042-9851,M1,Force - Investigation,Written Reprimand,2.0,Sustained,2018-04-17,2018.0,False,Use of force,True,True
+2017OPA-1030,17643-38221-20681-1914-13092,K2,Force - Reporting,Written Reprimand,2.0,Sustained,2017-09-28,2017.0,False,Use of force,True,True
+2018OPA-0520,28059-51392--1-2029-1785,K2,Conformance to Law,Suspension Without Pay,3.0,Sustained,2018-06-10,2018.0,False,Integrity & law,True,True
+2017OPA-0322,15010-32858-17587-905-11214,D1,Professionalism,Retired Prior to Proposed DAR - Discipline,,Sustained,2017-03-27,2017.0,True,Professionalism,True,True
+2017OPA-0550,15858-35702--1-145-303,G1,Supervisory Responsibility,No Discipline,0.0,Sustained,2017-05-25,2017.0,False,Procedural,True,True
+2018OPA-1037,36465-61462-39283-1110-2890,S3,Professionalism,Oral Reprimand,1.0,Sustained,2018-07-20,2018.0,False,Professionalism,True,True
+2017OPA-1283,18560-39409-21759-1194-13848,N3,"Stops, Detentions and Arrests",Suspension Without Pay,3.0,Sustained,2017-12-07,2017.0,False,Bias & stops,True,True
+2016OPA-0833,11754-26954--1-1252-583,S1,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2016-06-16,2016.0,False,Procedural,True,True
+2017OPA-0667,16358-35328--1-1772-1315,O1,"Stops, Detentions and Arrests",Oral Reprimand,1.0,Sustained,2017-07-02,2017.0,False,Bias & stops,True,True
+2015OPA-0377,4319-11123-6035-82-3823,D2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-03-01,2015.0,False,Procedural,True,True
+2017OPA-0204,14608-31981--1-1867-1700,B2,Vehicle Operation,Written Reprimand,2.0,Sustained,2016-12-07,2016.0,False,Procedural,True,True
+2015OPA-0082,3430-9046-5016-1634-3118,D3,Force - Use,Oral Reprimand,1.0,Sustained,2015-01-19,2015.0,False,Use of force,True,True
+2015OPA-0082,3430-9046-5017-1634-3060,D3,Force - Use,Oral Reprimand,1.0,Sustained,2015-01-19,2015.0,False,Use of force,True,True
+2017OPA-0526,15759-34248-18320-2143-11622,R2,Force - Reporting,Written Reprimand,2.0,Sustained,2017-05-23,2017.0,False,Use of force,True,True
+2017OPA-0617,16172-34932-18870-1773-9851,R2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2017-06-07,2017.0,False,Procedural,True,True
+2015OPA-0754,5342-13215--1-131-1301,K1,Integrity and Ethics,Retired Prior to Proposed DAR - Termination,,Sustained,2015-05-28,2015.0,True,Integrity & law,True,True
+OPA2014-0421,907-2243-1330-648-936,R2,Courtesy and Demeanor,Written Reprimand,2.0,Sustained,2014-07-31,2014.0,False,Professionalism,True,True
+2017OPA-0040,14078-31145-16847-1853-10780,E1,Investigations and Reports,Written Reprimand,2.0,Sustained,2016-11-10,2016.0,False,Procedural,True,True
+OPA2014-0018,51-61-39-1081-25,M3,Secondary Employment,No Discipline,0.0,Sustained,2014-05-02,2014.0,False,Procedural,True,True
+2017OPA-0410,15337-33517--1-1584-523,K2,Secondary Employment,Oral Reprimand,1.0,Sustained,2017-04-08,2017.0,False,Procedural,True,True
+2017OPA-0685,16350-35510-19679-113-9851,S2,Force - Investigation,Oral Reprimand,1.0,Sustained,2017-07-06,2017.0,False,Use of force,True,True
+2017OPA-0568,15945-34891-18514-1725-11727,M1,Investigations and Reports,Suspension Without Pay,3.0,Sustained,2017-06-05,2017.0,False,Procedural,True,True
+2018OPA-0636,29721-53357--1-2309-745,U1,Force - Reporting,Oral Reprimand,1.0,Sustained,2018-06-30,2018.0,False,Use of force,True,True
+2017OPA-1289,18752-39752-21958-600-13904,Q1,Supervisory Responsibility,Written Reprimand,2.0,Sustained,2017-12-13,2017.0,False,Procedural,True,True
+2015OPA-1334,7089-17098--1-1649-1301,N3,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-08-10,2015.0,False,Procedural,True,True
+2018OPA-0783,32018-56178-37582-1640-16611,S3,Force - Use,Suspension Without Pay,3.0,Sustained,2018-08-11,2018.0,False,Use of force,True,True
+2015OPA-1155,6312-15668-8249-93-5263,R2,Video and Audio Recording,Retired Prior to Proposed DAR - Discipline,,Sustained,2015-07-30,2015.0,True,Procedural,True,True
+2017OPA-1101,17936-38332-20944-2102-9851,Q1,Vehicle Operation,Suspension Without Pay,3.0,Sustained,2017-10-07,2017.0,False,Procedural,True,True
+2015OPA-1286,6806-16496--1-1403-477,O1,Professionalism,Suspension Without Pay,3.0,Sustained,2015-08-20,2015.0,False,Professionalism,True,True
+2016OPA-1139,12737-28699-17062-1235-8296,B3,Search and Seizure,Written Reprimand,2.0,Sustained,2016-05-19,2016.0,False,Bias & stops,True,True
+2017OPA-0702,16458-35525--1-537-2085,O1,"Training, Qualification and Certification",Oral Reprimand,1.0,Sustained,2017-03-29,2017.0,False,Procedural,True,True
+2017OPA-1137,18033-38600--1-1099-1522,K1,Professionalism,Suspension Without Pay,3.0,Sustained,2017-10-02,2017.0,False,Professionalism,True,True
+2015OPA-1888,8924-21052--1-944-826,M2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-11-28,2015.0,False,Procedural,True,True
+2019OPA-0105,40715-66621-43469-953-9851,O3,Force - Use,Disciplinary Transfer,3.0,Sustained,2018-12-05,2018.0,False,Use of force,True,True
+2017OPA-0962,17384-37347-20436-2400-12997,K1,Investigations and Reports,Oral Reprimand,1.0,Sustained,2017-09-12,2017.0,False,Procedural,True,True
+2017OPA-0981,17441-37376-20476-1710-13025,F2,Investigations and Reports,Resigned Prior to Proposed DAR - Discipline,,Sustained,2017-02-08,2017.0,True,Procedural,True,True
+2017OPA-0667,16358-35590--1-1692-1315,O1,"Stops, Detentions and Arrests",Written Reprimand,2.0,Sustained,2017-07-02,2017.0,False,Bias & stops,True,True
+2016OPA-0879,11984-27338-14605-1610-9216,J1,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2016-07-26,2016.0,False,Procedural,True,True
+2016OPA-1397,13517-30128--1-1853-613,E2,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2016-11-20,2016.0,False,Procedural,True,True
+2017OPA-0520,15693-34163-18251-2153-11600,E3,Video and Audio Recording,Written Reprimand,2.0,Sustained,2017-05-10,2017.0,False,Procedural,True,True
+2017OPA-0521,15733-34224--1-1254-523,S1,Bias-free Policing,Suspension Without Pay,3.0,Sustained,2017-05-18,2017.0,False,Bias & stops,True,True
+2015OPA-1853,8834-21097-10502-1652-6787,N1,Professionalism,Oral Reprimand,1.0,Sustained,2015-11-29,2015.0,False,Professionalism,True,True
+2016OPA-0218,9939-23316-11806-483-6472,W2,Administrative Procedures and Requirements,Written Reprimand,2.0,Sustained,2015-11-07,2015.0,False,Procedural,True,True
+2018OPA-0735,31432-55468-34548-1050-9851,K1,Integrity and Ethics,Suspension Without Pay,3.0,Sustained,2018-06-18,2018.0,False,Integrity & law,True,True
+2015OPA-1892,8946-21095--1-953-2398,Q2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-08-24,2015.0,False,Procedural,True,True
+2018OPA-0118,19559-42144--1-2241-1540,S2,Professionalism,Oral Reprimand,1.0,Sustained,2018-01-30,2018.0,False,Professionalism,True,True
+2018OPA-0740,31284-55294-35993-2239-9851,W2,Force - Use,Suspension Without Pay,3.0,Sustained,2018-07-05,2018.0,False,Use of force,True,True
+2017OPA-0906,17133-36796--1-2219-1630,D1,Bias-free Policing,Suspension Without Pay,3.0,Sustained,2017-08-28,2017.0,False,Bias & stops,True,True
+2017OPA-1067,17755-37959--1-1235-24,G3,Force - Reporting,Oral Reprimand,1.0,Sustained,2017-09-23,2017.0,False,Use of force,True,True
+2016OPA-0574,11065-25544--1-184-717,S2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-05-26,2016.0,False,Procedural,True,True
+2017OPA-0616,16082-34773--1-2398-24,R2,Professionalism,No Discipline,0.0,Sustained,2017-05-27,2017.0,False,Professionalism,True,True
+2018OPA-0195,21322-43288-24641-2169-14812,G3,Professionalism,Oral Reprimand,1.0,Sustained,2018-02-28,2018.0,False,Professionalism,True,True
+2015OPA-1670,8441-20114-10065-269-6436,O1,"Training, Qualification and Certification",Oral Reprimand,1.0,Sustained,2015-11-10,2015.0,False,Procedural,True,True
+2015OPA-0374,4311-11107--1-1834--1,E2,Integrity and Ethics,Resigned in Lieu of Termination,,Sustained,2015-02-15,2015.0,True,Integrity & law,True,True
+2018OPA-0213,21329-43279-24644-2242-14814,Q2,Investigations and Reports,Written Reprimand,2.0,Sustained,2018-02-28,2018.0,False,Procedural,True,True
+OPA2014-0731,2589-6383--1-72-356,L3,Force - Use,Suspension Without Pay,3.0,Sustained,2014-07-12,2014.0,False,Use of force,True,True
+2017OPA-0095,14277-31474--1-1578-1742,K1,Vehicle Operation,No Discipline,0.0,Sustained,2016-08-26,2016.0,False,Procedural,True,True
+2017OPA-0999,17490-37476-20525-940-13057,M3,Force - Investigation,Written Reprimand,2.0,Sustained,2017-09-05,2017.0,False,Use of force,True,True
+2017OPA-1109,17946-38353-20989-1792-13335,G3,Professionalism,Oral Reprimand,1.0,Sustained,2017-10-11,2017.0,False,Professionalism,True,True
+2015OPA-0784,5433-13820-7157-57-4550,U3,Bias-free Policing,No Discipline,0.0,Sustained,2015-06-01,2015.0,False,Bias & stops,True,True
+2016OPA-0663,11331-26018--1-263-369,S1,Obedience to Orders,Suspension Without Pay,3.0,Sustained,2016-06-11,2016.0,False,Procedural,True,True
+2015OPA-0082,3430-9045-5567-1538-3004,D3,Force - Use,Written Reprimand,2.0,Sustained,2015-01-19,2015.0,False,Use of force,True,True
+2015OPA-1752,8421-20090--1-480-388,D1,Supervisory Responsibility,Oral Reprimand,1.0,Sustained,2015-11-01,2015.0,False,Procedural,True,True
+2015OPA-1483,7808-18689--1-917-796,S3,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2015-09-29,2015.0,False,Procedural,True,True
+2017OPA-0147,14468-31789-17099-1768-9851,D3,Secondary Employment,Oral Reprimand,1.0,Sustained,2017-02-08,2017.0,False,Procedural,True,True
+2018OPA-0308,23686-46023--1-2321-986,K2,Bias-free Policing,Oral Reprimand,1.0,Sustained,2018-03-31,2018.0,False,Bias & stops,True,True
+2015OPA-1752,8421-20090-10400-480-6238,D1,Supervisory Responsibility,Oral Reprimand,1.0,Sustained,2015-11-01,2015.0,False,Procedural,True,True
+2015OPA-1586,8031-19279--1-882-826,M3,Professionalism,Suspension Without Pay,3.0,Sustained,2015-10-19,2015.0,False,Professionalism,True,True
+2016OPA-0518,10926-25352--1-1749-1301,F2,Property and Evidence,Suspension Without Pay,3.0,Sustained,2016-05-12,2016.0,False,Procedural,True,True
+OPA2014-0152,226-303--1-49-344,K1,Obedience to Orders,No Discipline,0.0,Sustained,2014-05-28,2014.0,False,Procedural,True,True
+2017OPA-0016,13993-31000-16678-492-10693,W1,Bias-free Policing,Written Reprimand,2.0,Sustained,2017-01-05,2017.0,False,Bias & stops,True,True
+2017OPA-1208,18186-38915--1-1571-250,K3,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2017-11-10,2017.0,False,Procedural,True,True
+2018OPA-0919,33855-58340-36881-1862-2830,C2,Vehicle Operation,Oral Reprimand,1.0,Sustained,2018-09-13,2018.0,False,Procedural,True,True
+2015OPA-0082,3430-9045-5016-1538-3118,D3,Force - Use,Written Reprimand,2.0,Sustained,2015-01-19,2015.0,False,Use of force,True,True
+2015OPA-1162,6357-16441-9008-1550-5786,M3,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-08-02,2015.0,False,Procedural,True,True
+2017OPA-1297,18801-39853-21972-300-9851,W2,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2017-11-26,2017.0,False,Procedural,True,True
+2017OPA-0798,16684-36602-19453-1599-12286,G1,Force - Reporting,Written Reprimand,2.0,Sustained,2017-07-25,2017.0,False,Use of force,True,True
+2017OPA-0701,16457-35523--1-619-2085,O1,"Training, Qualification and Certification",Oral Reprimand,1.0,Sustained,2017-03-29,2017.0,False,Procedural,True,True
+2017OPA-0215,14639-32570-17201-2173-11004,W3,"Stops, Detentions and Arrests",Written Reprimand,2.0,Sustained,2017-02-27,2017.0,False,Bias & stops,True,True
+2017OPA-0372,15195-33277-18095-1847-9851,K2,Bias-free Policing,Written Reprimand,2.0,Sustained,2017-03-19,2017.0,False,Bias & stops,True,True
+2016OPA-0550,11005-26016-13559-124-27,W1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-05-10,2016.0,False,Procedural,True,True
+2015OPA-0082,3430-9046-5339-1634-3002,D3,Force - Use,Oral Reprimand,1.0,Sustained,2015-01-19,2015.0,False,Use of force,True,True
+2016OPA-1332,13389-29874-17293-2006-9851,E2,Conformance to Law,Written Reprimand,2.0,Sustained,2016-10-01,2016.0,False,Integrity & law,True,True
+2017OPA-0040,14078-31528-16847-1850-10780,E1,Investigations and Reports,Written Reprimand,2.0,Sustained,2016-11-10,2016.0,False,Procedural,True,True
+2015OPA-1585,8048-21142-10620-953-6862,G3,Investigations and Reports,Oral Reprimand,1.0,Sustained,2015-09-08,2015.0,False,Procedural,True,True
+2015OPA-0216,3837-9999--1-1834-1630,E1,Integrity and Ethics,Resigned in Lieu of Termination,,Sustained,2015-02-10,2015.0,True,Integrity & law,True,True
+2016OPA-1338,13396-29883-15830-1575-10198,O2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-06-06,2015.0,False,Procedural,True,True
+2016OPA-0485,10788-24919-12852-1659-1716,B2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-05-02,2016.0,False,Procedural,True,True
+2015OPA-1585,8048-21142--1-953-1613,G3,Investigations and Reports,Oral Reprimand,1.0,Sustained,2015-09-08,2015.0,False,Procedural,True,True
+2015OPA-1242,6561-16471-8510-1172-4599,Q2,Bias-free Policing,Written Reprimand,2.0,Sustained,2015-07-21,2015.0,False,Bias & stops,True,True
+2015OPA-1922,9072-21315-10813-1815-6787,E2,Investigations and Reports,Oral Reprimand,1.0,Sustained,2015-06-30,2015.0,False,Procedural,True,True
+2015OPA-0512,4604-11653--1-1834-827,M1,Video and Audio Recording,Resigned in Lieu of Termination,,Sustained,2015-03-30,2015.0,True,Procedural,True,True
+2017OPA-0751,16414-35438-19170-822-12092,J1,Force - Investigation,Oral Reprimand,1.0,Sustained,2017-07-09,2017.0,False,Use of force,True,True
+2016OPA-0169,9792-22993--1-1679-966,U3,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-02-12,2016.0,False,Procedural,True,True
+2017OPA-0590,16025-35092-18610-1150-11753,S1,Investigations and Reports,Oral Reprimand,1.0,Sustained,2017-06-09,2017.0,False,Procedural,True,True
+2017OPA-1059,17745-37943-21265-1562-13501,D3,Force - Use,Termination,4.0,Sustained,2017-10-08,2017.0,False,Use of force,True,True
+2018OPA-0523,28323-51760-31486-1618-15965,E2,Professionalism,Written Reprimand,2.0,Sustained,2018-06-07,2018.0,False,Professionalism,True,True
+2015OPA-1650,8414-20056-10037-1658-6436,O1,"Training, Qualification and Certification",No Discipline,0.0,Sustained,2015-11-10,2015.0,False,Procedural,True,True
+2015OPA-0384,4335-11157-6055-1254-3844,K2,Secondary Employment,Oral Reprimand,1.0,Sustained,2015-03-24,2015.0,False,Procedural,True,True
+2017OPA-0315,15045-32938-17616-1658-2504,N3,Force - Use,Oral Reprimand,1.0,Sustained,2017-03-30,2017.0,False,Use of force,True,True
+2017OPA-0444,15491-33772-18053-574-11471,J2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2017-04-21,2017.0,False,Procedural,True,True
+2017OPA-0962,17384-37282-20436-2297-12997,K1,Video and Audio Recording,No Discipline,0.0,Sustained,2017-09-12,2017.0,False,Procedural,True,True
+OPA2014-0731,2589-6387-3817-257-431,L3,Force - Investigation,Written Reprimand,2.0,Sustained,2014-07-12,2014.0,False,Use of force,True,True
+2017OPA-0372,15195-33278--1-1577-1871,K2,Bias-free Policing,Written Reprimand,2.0,Sustained,2017-03-19,2017.0,False,Bias & stops,True,True
+2015OPA-1484,7805-18674-9444-1725-6079,D1,Property and Evidence,Suspension Without Pay,3.0,Sustained,2015-08-15,2015.0,False,Procedural,True,True
+2017OPA-0490,15610-34026-18540-645-9851,L1,Vehicle Operation,Written Reprimand,2.0,Sustained,2017-04-22,2017.0,False,Procedural,True,True
+2018OPA-0118,19559-42144-24079-2241-9851,S2,Professionalism,Oral Reprimand,1.0,Sustained,2018-01-30,2018.0,False,Professionalism,True,True
+2016OPA-0520,10925-25302--1-1213-626,S3,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2016-05-12,2016.0,False,Procedural,True,True
+2017OPA-0667,16358-35330--1-1661-1315,O1,"Stops, Detentions and Arrests",Oral Reprimand,1.0,Sustained,2017-07-02,2017.0,False,Bias & stops,True,True
+2018OPA-0118,19559-42143--1-2094-1540,S2,Professionalism,Oral Reprimand,1.0,Sustained,2018-01-30,2018.0,False,Professionalism,True,True
+2016OPA-0929,12112-27546--1-1771-898,E3,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2016-07-31,2016.0,False,Procedural,True,True
+2017OPA-0708,16467-35536-19208-2296-12009,C1,Bias-free Policing,Oral Reprimand,1.0,Sustained,2017-06-29,2017.0,False,Bias & stops,True,True
+2017OPA-0962,17384-37344-20436-2183-12997,K1,Investigations and Reports,Oral Reprimand,1.0,Sustained,2017-09-12,2017.0,False,Procedural,True,True
+2017OPA-0751,16414-35767-19962-828-9851,J1,Supervisory Responsibility,Written Reprimand,2.0,Sustained,2017-07-09,2017.0,False,Procedural,True,True
+2018OPA-0890,33693-58147-36684-1664-16952,M2,Investigations and Reports,Written Reprimand,2.0,Sustained,2018-09-11,2018.0,False,Procedural,True,True
+2015OPA-1286,6806-16497--1-1347-477,O1,Professionalism,Suspension Without Pay,3.0,Sustained,2015-08-20,2015.0,False,Professionalism,True,True
+2017OPA-0667,16358-35328-19263-1772-9851,O1,"Stops, Detentions and Arrests",Oral Reprimand,1.0,Sustained,2017-07-02,2017.0,False,Bias & stops,True,True
+2015OPA-1859,8843-20920-10691-1581-6380,E3,Force - Use,Suspension Without Pay,3.0,Sustained,2015-10-29,2015.0,False,Use of force,True,True
+2016OPA-0575,11023-25468--1-1170-24,O1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-04-25,2016.0,False,Procedural,True,True
+2017OPA-0629,16192-35411--1-612-523,F3,Administrative Procedures and Requirements,Written Reprimand,2.0,Sustained,2017-06-16,2017.0,False,Procedural,True,True
+2017OPA-1030,17643-38648-21117-2102-9851,K2,Force - Reporting,Written Reprimand,2.0,Sustained,2017-09-28,2017.0,False,Use of force,True,True
+2018OPA-1182,38892-64275--1-5077-1336,J2,Discretion and Authority,Resigned Prior to Proposed DAR - Discipline,,Sustained,2018-12-04,2018.0,True,Professionalism,True,True
+2017OPA-0567,15937-34508-18505-2163-7347,B1,Bias - Reporting,No Discipline,0.0,Sustained,2017-06-06,2017.0,False,Bias & stops,True,True
+2016OPA-0629,11273-26449--1-346-2398,G1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-01-23,2016.0,False,Procedural,True,True
+2017OPA-0139,14431-31724-17049-1254-9851,S1,Force - Reporting,No Discipline,0.0,Sustained,2017-01-28,2017.0,False,Use of force,True,True
+2018OPA-0422,26147-49063--1-1042-1630,M1,Force - Investigation,Written Reprimand,2.0,Sustained,2018-04-17,2018.0,False,Use of force,True,True
+2018OPA-1006,35829-60734--1-1613-567,K1,Conformance to Law,Resigned Prior to Proposed DAR - Termination,,Sustained,2018-10-02,2018.0,True,Integrity & law,True,True
+2018OPA-0533,28476-51868--1-1837-1859,S1,Obedience to Orders,Suspension Without Pay,3.0,Sustained,2018-06-08,2018.0,False,Procedural,True,True
+2017OPA-0157,14481-31833-17055-1118-1716,Q1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2017-02-14,2017.0,False,Procedural,True,True
+2018OPA-0781,31728-55818--1-311-399,W2,Bias-free Policing,Suspension Without Pay,3.0,Sustained,2018-08-08,2018.0,False,Bias & stops,True,True
+2015OPA-0826,5542-14519-7302-1778-4639,G1,Investigations and Reports,Oral Reprimand,1.0,Sustained,2015-06-09,2015.0,False,Procedural,True,True
+2017OPA-0420,15315-33467-19847-1235-9851,N2,Vehicle Operation,Suspension Without Pay,3.0,Sustained,2017-04-18,2017.0,False,Procedural,True,True
+2017OPA-1230,18439-39224-21443-1651-13391,U2,Force - Reporting,Oral Reprimand,1.0,Sustained,2017-10-31,2017.0,False,Use of force,True,True
+2015OPA-1571,8047-19303--1-788-1010,D1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-10-08,2015.0,False,Procedural,True,True
+2016OPA-0664,11357-26074--1-1251-1301,R1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-06-10,2016.0,False,Procedural,True,True
+OPA2014-0731,2589-6387--1-257-356,L3,Force - Investigation,Written Reprimand,2.0,Sustained,2014-07-12,2014.0,False,Use of force,True,True
+2018OPA-0063,19144-41826--1-1067-333,L3,Supervisory Responsibility,No Discipline,0.0,Sustained,2018-01-10,2018.0,False,Procedural,True,True
+2017OPA-1259,18522-39375--1-1218-473,O1,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2017-10-28,2017.0,False,Procedural,True,True
+2018OPA-0079,19276-40648--1-2312-303,E3,"Stops, Detentions and Arrests",Written Reprimand,2.0,Sustained,2018-01-14,2018.0,False,Bias & stops,True,True
+2016OPA-0927,12133-27589--1-1710-1780,F1,Professionalism,Suspension Without Pay,3.0,Sustained,2016-08-01,2016.0,False,Professionalism,True,True
+2015OPA-1631,8174-19514--1-1740-826,M1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-10-14,2015.0,False,Procedural,True,True
+2017OPA-0521,15733-34377--1-1123-524,S1,Bias-free Policing,Oral Reprimand,1.0,Sustained,2017-05-18,2017.0,False,Bias & stops,True,True
+2017OPA-0223,14638-32686-17199-2109-11002,M1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2017-02-28,2017.0,False,Procedural,True,True
+2017OPA-0121,14346-31584--1-1731-1630,K1,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2017-01-11,2017.0,False,Procedural,True,True
+2018OPA-0312,23873-46259--1-576-1829,M1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2018-03-23,2018.0,False,Procedural,True,True
+2015OPA-1903,9018-21203-10956-1571-4684,M2,Professionalism,Oral Reprimand,1.0,Sustained,2015-07-12,2015.0,False,Professionalism,True,True
+2017OPA-1283,18560-39410-21759-1658-13848,N3,"Stops, Detentions and Arrests",Written Reprimand,2.0,Sustained,2017-12-07,2017.0,False,Bias & stops,True,True
+2016OPA-0474,10749-24863--1-1166-1590,F3,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2016-04-06,2016.0,False,Procedural,True,True
+2018OPA-0038,19068-40348-22505-816-14218,S2,Conformance to Law,Retired Prior to Proposed DAR - Termination,,Sustained,2018-01-07,2018.0,True,Integrity & law,True,True
+2017OPA-0731,16501-35592--1-756-260,U2,Force - Investigation,Written Reprimand,2.0,Sustained,2017-07-11,2017.0,False,Use of force,True,True
+2017OPA-0550,15858-35702--1-145-2398,G1,Supervisory Responsibility,No Discipline,0.0,Sustained,2017-05-25,2017.0,False,Procedural,True,True
+2017OPA-1230,18439-39220-21443-939-13391,U2,Force - Reporting,Oral Reprimand,1.0,Sustained,2017-10-31,2017.0,False,Use of force,True,True
+2018OPA-0429,26418-49404--1-89-1651,W1,Vehicle Operation,Oral Reprimand,1.0,Sustained,2018-04-29,2018.0,False,Procedural,True,True
+2016OPA-1338,13396-30257-15830-1590-10198,O2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-06-06,2015.0,False,Procedural,True,True
+2018OPA-0238,22361-46006--1-1615-656,99,Force - Reporting,Written Reprimand,2.0,Sustained,2018-03-13,2018.0,False,Use of force,True,True
+2016OPA-1332,13389-29874-15822-2006-10192,E2,Conformance to Law,Written Reprimand,2.0,Sustained,2016-10-01,2016.0,False,Integrity & law,True,True
+2016OPA-0272,10164-23733--1-1123-405,O3,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-02-11,2016.0,False,Procedural,True,True
+OPA2014-0216,314-451--1-1181-1742,S2,Force - Use,Termination,4.0,Sustained,2014-06-22,2014.0,False,Use of force,True,True
+2017OPA-0962,17384-37282-20567-2297-13089,K1,Video and Audio Recording,No Discipline,0.0,Sustained,2017-09-12,2017.0,False,Procedural,True,True
+2016OPA-0653,11303-25979--1-1235-1264,N3,Self-reporting Obligations,Oral Reprimand,1.0,Sustained,2016-06-05,2016.0,False,Integrity & law,True,True
+2015OPA-1868,8857-20939--1-1891-626,S2,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2015-12-10,2015.0,False,Procedural,True,True
+2017OPA-0717,16475-35549--1-788-1010,F2,Video and Audio Recording,Retired Prior to Proposed DAR - Discipline,,Sustained,2017-07-10,2017.0,True,Procedural,True,True
+OPA2014-0126,183-246--1-1055-1651,Q2,Vehicle Operation,Oral Reprimand,1.0,Sustained,2014-04-21,2014.0,False,Procedural,True,True
+2017OPA-0388,15261-33366--1-1871-1814,N3,Video and Audio Recording,Resigned Prior to Proposed DAR - Discipline,,Sustained,2017-04-15,2017.0,True,Procedural,True,True
+2018OPA-0175,20861-44382-24180-865-14732,W3,Force - Investigation,Oral Reprimand,1.0,Sustained,2018-02-21,2018.0,False,Use of force,True,True
+2015OPA-1784,8500-20209-12427-853-5327,E1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-08-05,2015.0,False,Procedural,True,True
+2015OPA-0086,3440-9496-5034-1542-3130,D3,Force - Use,Oral Reprimand,1.0,Sustained,2015-01-19,2015.0,False,Use of force,True,True
+2017OPA-0521,15733-34224-18304-1254-6645,S1,Bias-free Policing,Suspension Without Pay,3.0,Sustained,2017-05-18,2017.0,False,Bias & stops,True,True
+OPA2014-0233,343-510--1-1622-1742,D3,Force - Use,Suspension Without Pay,3.0,Sustained,2014-06-25,2014.0,False,Use of force,True,True
+OPA2014-0161,233-706-211-1556-185,M1,"Stops, Detentions and Arrests",Oral Reprimand,1.0,Sustained,2014-06-02,2014.0,False,Bias & stops,True,True
+OPA2014-0233,343-510-351-1622-300,D3,Force - Use,Suspension Without Pay,3.0,Sustained,2014-06-25,2014.0,False,Use of force,True,True
+2018OPA-1022,35936-60847--1-2136-1506,F3,Investigations and Reports,Resigned Prior to Proposed DAR - Discipline,,Sustained,2018-10-20,2018.0,True,Procedural,True,True
+2017OPA-0372,15195-33277--1-1847-1871,K2,Bias-free Policing,Written Reprimand,2.0,Sustained,2017-03-19,2017.0,False,Bias & stops,True,True
+2016OPA-1394,13530-30163--1-1589-90,E2,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2016-11-24,2016.0,False,Procedural,True,True
+2017OPA-1080,17724-37898-20760-2172-13182,E2,Professionalism,Written Reprimand,2.0,Sustained,2017-10-08,2017.0,False,Professionalism,True,True
+OPA2014-0842,2976-8072-4360-1195-2724,D1,Integrity and Ethics,Termination,4.0,Sustained,2014-07-17,2014.0,False,Integrity & law,True,True
+2016OPA-1211,12932-29085-15345-1050-9916,Q1,Professionalism,Suspension Without Pay,3.0,Sustained,2016-09-24,2016.0,False,Professionalism,True,True
+2016OPA-1488,13810-33149-17811-1812-9851,E2,Property and Evidence,Oral Reprimand,1.0,Sustained,2016-12-14,2016.0,False,Procedural,True,True
+2017OPA-1059,17745-37943-21266-1562-13502,D3,Force - Use,Termination,4.0,Sustained,2017-10-08,2017.0,False,Use of force,True,True
+2018OPA-0799,32274-56467-35332-725-16674,F2,Professionalism,Suspension Without Pay,3.0,Sustained,2018-08-03,2018.0,False,Professionalism,True,True
+2016OPA-0666,11323-26003--1-1699-1399,S3,Video and Audio Recording,No Discipline,0.0,Sustained,2016-06-14,2016.0,False,Procedural,True,True
+2015OPA-0082,3430-9046-5567-1634-3004,D3,Force - Use,Oral Reprimand,1.0,Sustained,2015-01-19,2015.0,False,Use of force,True,True
+2015OPA-1847,8826-20894--1-1583-303,B3,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-10-28,2015.0,False,Procedural,True,True
+2018OPA-0059,19170-40479-22598-1106-14277,M2,Professionalism,Written Reprimand,2.0,Sustained,2018-01-15,2018.0,False,Professionalism,True,True
+2015OPA-0082,3430-9045-4878-1538-3031,D3,Force - Use,Written Reprimand,2.0,Sustained,2015-01-19,2015.0,False,Use of force,True,True
+2015OPA-0082,3430-9045-5089-1538-3171,D3,Force - Use,Written Reprimand,2.0,Sustained,2015-01-19,2015.0,False,Use of force,True,True
+2016OPA-0187,9903-23237-11754-325-7569,N3,Supervisory Responsibility,Written Reprimand,2.0,Sustained,2016-02-04,2016.0,False,Procedural,True,True
+2017OPA-0372,15195-33278-18095-1577-9851,K2,Bias-free Policing,Written Reprimand,2.0,Sustained,2017-03-19,2017.0,False,Bias & stops,True,True
+2018OPA-0244,22474-44595-25776-2313-15010,B3,"Stops, Detentions and Arrests",Written Reprimand,2.0,Sustained,2018-03-16,2018.0,False,Bias & stops,True,True
+2018OPA-0238,22361-46006-38953-1615-14948,99,Force - Reporting,Written Reprimand,2.0,Sustained,2018-03-13,2018.0,False,Use of force,True,True
+2017OPA-0350,15143-33169--1-1548-1550,R1,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2017-04-06,2017.0,False,Procedural,True,True
+2016OPA-0518,10926-25303-13036-1797-8280,F2,Conformance to Law,Suspension Without Pay,3.0,Sustained,2016-05-12,2016.0,False,Integrity & law,True,True
+2017OPA-0444,15491-33772-18330-574-9851,J2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2017-04-21,2017.0,False,Procedural,True,True
+2017OPA-1287,18742-39730--1-267-388,D2,Timekeeping and Payroll,Suspension Without Pay,3.0,Sustained,2017-12-16,2017.0,False,Procedural,True,True
+2017OPA-1030,17643-38648--1-2102-1672,K2,Force - Reporting,Written Reprimand,2.0,Sustained,2017-09-28,2017.0,False,Use of force,True,True
+2019OPA-0168,41704-67965-44493-2239-18584,W2,Discretion and Authority,Suspension Without Pay,3.0,Sustained,2018-05-29,2018.0,False,Professionalism,True,True
+2015OPA-0057,3347-8805--1-1362-1952,K1,Courtesy and Demeanor,Written Reprimand,2.0,Sustained,2015-01-13,2015.0,False,Professionalism,True,True
+2016OPA-0400,10508-24442--1-705-2398,O3,Force - Use,Oral Reprimand,1.0,Sustained,2016-01-21,2016.0,False,Use of force,True,True
+2018OPA-0567,29042-52542--1-1688-1415,E2,Alcohol and Substance Use,Suspension Without Pay,3.0,Sustained,2018-06-24,2018.0,False,Integrity & law,True,True
+2015OPA-1484,7805-18915-9444-1881-6079,D1,Property and Evidence,Suspension Without Pay,3.0,Sustained,2015-08-15,2015.0,False,Procedural,True,True
+2017OPA-0751,16414-35438--1-822-1582,J1,Force - Investigation,Oral Reprimand,1.0,Sustained,2017-07-09,2017.0,False,Use of force,True,True
+2016OPA-0929,12112-27545--1-1789-898,E3,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2016-07-31,2016.0,False,Procedural,True,True
+2017OPA-0112,14378-31636-17441-1658-9851,U2,Force - Use,Suspension Without Pay,3.0,Sustained,2017-01-30,2017.0,False,Use of force,True,True
+2017OPA-1059,17745-37942-21265-2121-13501,D3,Force - Use,Termination,4.0,Sustained,2017-10-08,2017.0,False,Use of force,True,True
+2017OPA-0590,16025-35092-18609-1150-11793,S1,Investigations and Reports,Oral Reprimand,1.0,Sustained,2017-06-09,2017.0,False,Procedural,True,True
+2017OPA-1091,17861-38180-20869-457-13256,K1,Performance of Duty,Oral Reprimand,1.0,Sustained,2017-10-18,2017.0,False,Procedural,True,True
+2016OPA-1488,13810-30675-16301-2197-10204,E2,Property and Evidence,Written Reprimand,2.0,Sustained,2016-12-14,2016.0,False,Procedural,True,True
+2017OPA-1289,18752-39752-21923-600-13941,Q1,Supervisory Responsibility,Written Reprimand,2.0,Sustained,2017-12-13,2017.0,False,Procedural,True,True
+2017OPA-0813,16807-36121-20286-1089-9851,E2,"Stops, Detentions and Arrests",Oral Reprimand,1.0,Sustained,2017-07-01,2017.0,False,Bias & stops,True,True
+2018OPA-0919,33855-58340-36882-1862-17013,C2,Vehicle Operation,Oral Reprimand,1.0,Sustained,2018-09-13,2018.0,False,Procedural,True,True
+2017OPA-1030,17643-38648-20681-2102-13092,K2,Force - Reporting,Written Reprimand,2.0,Sustained,2017-09-28,2017.0,False,Use of force,True,True
+2017OPA-0667,16358-35329-19263-1804-9851,O1,"Stops, Detentions and Arrests",Oral Reprimand,1.0,Sustained,2017-07-02,2017.0,False,Bias & stops,True,True
+2015OPA-0877,5466-13602--1-882-399,M1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-04-24,2015.0,False,Procedural,True,True
+2017OPA-0972,17398-37300-20445-188-13003,J1,Force - Reporting,Oral Reprimand,1.0,Sustained,2017-09-18,2017.0,False,Use of force,True,True
+2015OPA-1438,7684-18368--1-953-2398,N2,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2015-08-01,2015.0,False,Procedural,True,True
+2017OPA-0667,16358-35330-19263-1661-9851,O1,"Stops, Detentions and Arrests",Oral Reprimand,1.0,Sustained,2017-07-02,2017.0,False,Bias & stops,True,True
+2015OPA-1522,7965-19169--1-853-2398,E1,Force - Use,Suspension Without Pay,3.0,Sustained,2015-05-31,2015.0,False,Use of force,True,True
+2017OPA-0751,16414-35767-19170-828-12092,J1,Supervisory Responsibility,Written Reprimand,2.0,Sustained,2017-07-09,2017.0,False,Procedural,True,True
+2015OPA-1448,7713-18479-9299-1829-4955,E3,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-09-20,2015.0,False,Procedural,True,True
+2015OPA-0769,5378-13320--1-1559-328,B3,Conformance to Law,Suspension Without Pay,3.0,Sustained,2015-05-30,2015.0,False,Integrity & law,True,True
+2016OPA-1507,13876-30787--1-452-1630,D1,Vehicle Operation,Suspension Without Pay,3.0,Sustained,2016-12-22,2016.0,False,Procedural,True,True
+2015OPA-1832,8711-20930-10384-1756-6723,L2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-11-27,2015.0,False,Procedural,True,True
+2016OPA-0519,10929-25925-13044-1817-8438,M1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-05-16,2016.0,False,Procedural,True,True
+2017OPA-0906,17133-36796-20181-2219-12864,D1,Bias-free Policing,Suspension Without Pay,3.0,Sustained,2017-08-28,2017.0,False,Bias & stops,True,True
+2018OPA-1120,37516-62707-40259-467-17639,F2,Professionalism,Suspension Without Pay,3.0,Sustained,2018-11-19,2018.0,False,Professionalism,True,True
+2018OPA-1120,37516-62707-40260-467-16753,F2,Professionalism,Suspension Without Pay,3.0,Sustained,2018-11-19,2018.0,False,Professionalism,True,True
+2018OPA-0488,27407-50623-30704-756-15121,U2,Force - Use,Resigned Prior to Proposed DAR - Discipline,,Sustained,2018-05-06,2018.0,True,Use of force,True,True
+2018OPA-0321,23836-47674-27094-1812-15230,E3,Professionalism,Suspension Without Pay,3.0,Sustained,2018-04-07,2018.0,False,Professionalism,True,True
+2015OPA-1897,8972-21136--1-944-591,D2,Video and Audio Recording,Retired Prior to Proposed DAR - Discipline,,Sustained,2015-12-15,2015.0,True,Procedural,True,True
+2017OPA-1125,18000-38525-21049-1796-13382,O1,Vehicle Operation,Oral Reprimand,1.0,Sustained,2017-10-30,2017.0,False,Procedural,True,True
+2016OPA-0879,11984-27339--1-1615-1582,J1,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2016-07-26,2016.0,False,Procedural,True,True
+OPA2014-0307,580-1083-908-186-673,M1,Courtesy and Demeanor,Written Reprimand,2.0,Sustained,2014-05-18,2014.0,False,Professionalism,True,True
+2018OPA-0065,19182-40500--1-181-322,Q2,Professionalism,Suspension Without Pay,3.0,Sustained,2017-12-28,2017.0,False,Professionalism,True,True
+2016OPA-1139,12737-28699-15074-1235-2890,B3,Search and Seizure,Written Reprimand,2.0,Sustained,2016-05-19,2016.0,False,Bias & stops,True,True
+2018OPA-0950,34729-59456--1-2158-1862,W3,Professionalism,Written Reprimand,2.0,Sustained,2018-09-10,2018.0,False,Professionalism,True,True
+2017OPA-0755,16597-36380-19355-12-12289,K2,Secondary Employment,Oral Reprimand,1.0,Sustained,2017-07-22,2017.0,False,Procedural,True,True
+2017OPA-1052,17548-37558--1-1042-812,D2,Force - Investigation,Oral Reprimand,1.0,Sustained,2017-09-22,2017.0,False,Use of force,True,True
+2015OPA-1664,8435-20105-10058-11-6436,O1,"Training, Qualification and Certification",Written Reprimand,2.0,Sustained,2015-11-10,2015.0,False,Procedural,True,True
+2018OPA-0019,19001-40205-22233-1654-9851,K1,Integrity and Ethics,Terminated Prior to Proposed DAR - Termination,4.0,Sustained,2018-01-04,2018.0,False,Integrity & law,True,True
+2017OPA-0153,14428-31717-17432-1858-9851,Q1,Force - Reporting,Written Reprimand,2.0,Sustained,2017-01-23,2017.0,False,Use of force,True,True
+2018OPA-0094,19315-40712--1-1550-1672,E2,Self-reporting Obligations,Oral Reprimand,1.0,Sustained,2017-12-10,2017.0,False,Integrity & law,True,True
+2017OPA-0248,14737-32206--1-822-1700,U2,Video and Audio Recording,Suspension Without Pay,3.0,Sustained,2017-02-11,2017.0,False,Procedural,True,True
+2017OPA-1180,18194-38829--1-1705-1859,R3,Force - Reporting,Oral Reprimand,1.0,Sustained,2017-10-24,2017.0,False,Use of force,True,True
+2016OPA-0358,10381-24191--1-1806-294,N3,Integrity and Ethics,Suspension Without Pay,3.0,Sustained,2016-03-27,2016.0,False,Integrity & law,True,True
+2017OPA-0521,15733-34377--1-1123-523,S1,Bias-free Policing,Oral Reprimand,1.0,Sustained,2017-05-18,2017.0,False,Bias & stops,True,True
+2018OPA-0063,19144-41826-23863-1067-9851,L3,Supervisory Responsibility,No Discipline,0.0,Sustained,2018-01-10,2018.0,False,Procedural,True,True
+2015OPA-0082,3430-9046-5089-1634-3171,D3,Force - Use,Oral Reprimand,1.0,Sustained,2015-01-19,2015.0,False,Use of force,True,True
+2017OPA-0410,15337-33517-18298-1584-11294,K2,Secondary Employment,Oral Reprimand,1.0,Sustained,2017-04-08,2017.0,False,Procedural,True,True
+2017OPA-0550,15858-35702-18516-145-11729,G1,Supervisory Responsibility,No Discipline,0.0,Sustained,2017-05-25,2017.0,False,Procedural,True,True
+2017OPA-0550,15858-35702-19658-145-9851,G1,Supervisory Responsibility,No Discipline,0.0,Sustained,2017-05-25,2017.0,False,Procedural,True,True
+2016OPA-1527,13909-30852--1-2162-943,J1,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-12-23,2016.0,False,Procedural,True,True
+2015OPA-1644,8408-20050-10031-410-6436,O1,"Training, Qualification and Certification",No Discipline,0.0,Sustained,2015-11-10,2015.0,False,Procedural,True,True
+2017OPA-0420,15315-33468-19847-1823-9851,N2,Vehicle Operation,Written Reprimand,2.0,Sustained,2017-04-18,2017.0,False,Procedural,True,True
+2017OPA-0875,17042-36645--1-1712-1750,N3,"Stops, Detentions and Arrests",Written Reprimand,2.0,Sustained,2017-08-20,2017.0,False,Bias & stops,True,True
+2018OPA-0396,25701-48517-28913-1783-15527,S2,Professionalism,Oral Reprimand,1.0,Sustained,2018-05-05,2018.0,False,Professionalism,True,True
+2018OPA-0301,23497-45968--1-1654-1612,N3,Obedience to Orders,Terminated Prior to Proposed DAR - Termination,4.0,Sustained,2018-03-30,2018.0,False,Procedural,True,True
+2017OPA-0518,15707-34188-18263-1443-11605,C2,Investigations and Reports,Written Reprimand,2.0,Sustained,2017-05-05,2017.0,False,Procedural,True,True
+2016OPA-1145,12755-28757--1-773-1611,O1,"Training, Qualification and Certification",Oral Reprimand,1.0,Sustained,2016-09-14,2016.0,False,Procedural,True,True
+2015OPA-0763,5374-13314-7107-93-4525,K2,Video and Audio Recording,Retired Prior to Proposed DAR - Discipline,,Sustained,2015-05-29,2015.0,True,Procedural,True,True
+2018OPA-0862,32463-57148--1-901-1106,C3,Force - Reporting,Oral Reprimand,1.0,Sustained,2018-08-04,2018.0,False,Use of force,True,True
+2017OPA-0096,14276-31470--1-1560-1490,M3,Video and Audio Recording,Written Reprimand,2.0,Sustained,2017-01-25,2017.0,False,Procedural,True,True
+2018OPA-0310,23761-47668-27013-1145-15231,E3,Force - Investigation,Oral Reprimand,1.0,Sustained,2018-04-06,2018.0,False,Use of force,True,True
+2018OPA-0545,27905-52164--1-953-570,R2,Vehicle Operation,Written Reprimand,2.0,Sustained,2018-05-13,2018.0,False,Procedural,True,True
+OPA2014-0731,2589-6383--1-72-656,L3,Force - Use,Suspension Without Pay,3.0,Sustained,2014-07-12,2014.0,False,Use of force,True,True
+2018OPA-0468,27038-50173--1-1660-1859,O1,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2018-04-15,2018.0,False,Procedural,True,True
+2017OPA-0147,14468-31789-17039-1768-10899,D3,Secondary Employment,Oral Reprimand,1.0,Sustained,2017-02-08,2017.0,False,Procedural,True,True
+2017OPA-1123,17919-38303--1-756-312,N3,Force - Investigation,Suspension Without Pay,3.0,Sustained,2017-10-18,2017.0,False,Use of force,True,True
+2018OPA-1022,35936-60847--1-2136-2064,F3,Investigations and Reports,Resigned Prior to Proposed DAR - Discipline,,Sustained,2018-10-20,2018.0,True,Procedural,True,True
+2017OPA-1010,17553-37565-20595-2145-9851,E2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2016-07-28,2016.0,False,Procedural,True,True
+2017OPA-1059,17745-37943-21250-1562-13491,D3,Force - Use,Termination,4.0,Sustained,2017-10-08,2017.0,False,Use of force,True,True
+OPA2014-0731,2589-6386-3817-774-431,L3,Force - Reporting,Oral Reprimand,1.0,Sustained,2014-07-12,2014.0,False,Use of force,True,True
+OPA2014-0233,343-511--1-1662-1742,D3,Force - Use,Suspension Without Pay,3.0,Sustained,2014-06-25,2014.0,False,Use of force,True,True
+OPA2014-0731,2589-6387--1-257-656,L3,Force - Investigation,Written Reprimand,2.0,Sustained,2014-07-12,2014.0,False,Use of force,True,True
+2016OPA-1488,13810-30675-17811-2197-9851,E2,Property and Evidence,Written Reprimand,2.0,Sustained,2016-12-14,2016.0,False,Procedural,True,True
+2017OPA-0112,14378-31636-16944-1658-10834,U2,Force - Use,Suspension Without Pay,3.0,Sustained,2017-01-30,2017.0,False,Use of force,True,True
+2017OPA-0490,15610-34026--1-645-966,L1,Vehicle Operation,Written Reprimand,2.0,Sustained,2017-04-22,2017.0,False,Procedural,True,True
+2016OPA-0497,10828-25052-12922-267-4684,D2,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-12-17,2015.0,False,Procedural,True,True
+2017OPA-0751,16414-35438-19962-822-9851,J1,Force - Investigation,Oral Reprimand,1.0,Sustained,2017-07-09,2017.0,False,Use of force,True,True
+2017OPA-1030,17643-38221-20859-1914-13250,K2,Force - Reporting,Written Reprimand,2.0,Sustained,2017-09-28,2017.0,False,Use of force,True,True
+2017OPA-0040,14078-31145-16591-1853-9851,E1,Investigations and Reports,Written Reprimand,2.0,Sustained,2016-11-10,2016.0,False,Procedural,True,True
+2017OPA-1208,18186-38915-21356-1571-13471,K3,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2017-11-10,2017.0,False,Procedural,True,True
+2015OPA-1674,8445-20118-10069-320-6436,O1,"Training, Qualification and Certification",Retired Prior to Proposed DAR - Discipline,,Sustained,2015-11-10,2015.0,True,Procedural,True,True
+2018OPA-0250,20660-42450-23981-2175-14699,D3,Search and Seizure,Oral Reprimand,1.0,Sustained,2018-02-17,2018.0,False,Bias & stops,True,True
+2015OPA-0057,3347-8805--1-1362-583,K1,Courtesy and Demeanor,Written Reprimand,2.0,Sustained,2015-01-13,2015.0,False,Professionalism,True,True
+2016OPA-0927,12133-27590--1-1685-1780,F1,Professionalism,Suspension Without Pay,3.0,Sustained,2016-08-01,2016.0,False,Professionalism,True,True
+2019OPA-0105,40715-66621-43469-953-9851,O3,Force - Use,Suspension Without Pay,3.0,Sustained,2018-12-05,2018.0,False,Use of force,True,True
+2016OPA-1507,13876-30788--1-1567-1630,D1,Vehicle Operation,Suspension Without Pay,3.0,Sustained,2016-12-22,2016.0,False,Procedural,True,True
+2015OPA-0607,4892-12306--1-390-377,S1,Obedience to Orders,Suspension Without Pay,3.0,Sustained,2015-05-01,2015.0,False,Procedural,True,True
+2015OPA-1426,7662-18334--1-780-1301,E1,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2015-08-08,2015.0,False,Procedural,True,True
+2018OPA-0144,20277-42019-23625-1050-14627,W3,Retaliation and Harassment,Suspension Without Pay,3.0,Sustained,2018-02-10,2018.0,False,Integrity & law,True,True
+2016OPA-0463,10720-24796-12782-447-8280,F2,Investigations and Reports,Suspension Without Pay,3.0,Sustained,2016-04-30,2016.0,False,Procedural,True,True
+2015OPA-0394,4349-11165-6073-305-3858,Q1,Integrity and Ethics,Retired Prior to Proposed DAR - Termination,,Sustained,2015-02-02,2015.0,True,Integrity & law,True,True
+2018OPA-0834,32639-56906-35704-1639-16753,F2,Professionalism,Suspension Without Pay,3.0,Sustained,2018-08-23,2018.0,False,Professionalism,True,True
+2018OPA-0642,29825-53476--1-2363-8,G3,Search and Seizure,Written Reprimand,2.0,Sustained,2018-07-07,2018.0,False,Bias & stops,True,True
+2018OPA-0010,18955-40080-22133-1576-4634,K2,Secondary Employment,Oral Reprimand,1.0,Sustained,2018-12-31,2018.0,False,Procedural,True,True
+2018OPA-0429,26418-49404-29806-89-15683,W1,Vehicle Operation,Oral Reprimand,1.0,Sustained,2018-04-29,2018.0,False,Procedural,True,True
+2017OPA-1008,17497-37479--1-1197-812,O1,Performance of Duty,Written Reprimand,2.0,Sustained,2017-06-19,2017.0,False,Procedural,True,True
+2015OPA-1635,8387-20017--1-1539-2398,G3,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2015-05-14,2015.0,False,Procedural,True,True
+2016OPA-0879,11984-27339-14605-1615-9216,J1,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2016-07-26,2016.0,False,Procedural,True,True
+2016OPA-1374,13478-30037-15927-1147-10251,N3,Property and Evidence,No Discipline,0.0,Sustained,2016-11-18,2016.0,False,Procedural,True,True
+2017OPA-0153,14428-31717--1-1858-1630,Q1,Force - Reporting,Written Reprimand,2.0,Sustained,2017-01-23,2017.0,False,Use of force,True,True
+2015OPA-0921,5701-14097--1-1167-2398,W3,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-03-23,2015.0,False,Procedural,True,True
+2017OPA-0080,14174-31309--1-2214-251,E2,Professionalism,Written Reprimand,2.0,Sustained,2017-01-20,2017.0,False,Professionalism,True,True
+2016OPA-1066,12549-28394-14882-1689-8022,R3,Video and Audio Recording,Suspension Without Pay,3.0,Sustained,2016-08-14,2016.0,False,Procedural,True,True
+2017OPA-0322,15010-32858--1-905-954,D1,Professionalism,Retired Prior to Proposed DAR - Discipline,,Sustained,2017-03-27,2017.0,True,Professionalism,True,True
+OPA2014-0544,1652-5157-2568-1195-1579,C2,Integrity and Ethics,Termination,4.0,Sustained,2014-08-10,2014.0,False,Integrity & law,True,True
+2017OPA-0708,16467-35536-19209-2296-9851,C1,Bias-free Policing,Oral Reprimand,1.0,Sustained,2017-06-29,2017.0,False,Bias & stops,True,True
+2018OPA-0740,31284-55294--1-2239-1506,W2,Force - Use,Suspension Without Pay,3.0,Sustained,2018-07-05,2018.0,False,Use of force,True,True
+2017OPA-1179,17964-38463--1-8046-251,C1,Bias-free Policing,Written Reprimand,2.0,Sustained,2017-10-27,2017.0,False,Bias & stops,True,True
+2017OPA-0761,16607-36333-19374-1769-12307,M1,Property and Evidence,Written Reprimand,2.0,Sustained,2017-03-26,2017.0,False,Procedural,True,True
+2018OPA-0436,26520-50016-29730-750-15677,D1,Professionalism,Oral Reprimand,1.0,Sustained,2018-05-16,2018.0,False,Professionalism,True,True
+2015OPA-0711,5256-13017--1-1685-1301,W1,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2015-05-06,2015.0,False,Procedural,True,True
+2017OPA-0521,15733-34224--1-1254-524,S1,Bias-free Policing,Suspension Without Pay,3.0,Sustained,2017-05-18,2017.0,False,Bias & stops,True,True
+2017OPA-1230,18439-39224-21442-1651-9851,U2,Force - Reporting,Oral Reprimand,1.0,Sustained,2017-10-31,2017.0,False,Use of force,True,True
+2017OPA-0550,15858-34413-19658-2197-9851,G1,Force - Reporting,Oral Reprimand,1.0,Sustained,2017-05-25,2017.0,False,Use of force,True,True
+2017OPA-0167,14513-31879--1-160-978,E3,Video and Audio Recording,Written Reprimand,2.0,Sustained,2017-01-30,2017.0,False,Procedural,True,True
+2017OPA-1288,18753-40467-21922-2214-13940,E2,Property and Evidence,Oral Reprimand,1.0,Sustained,2017-11-15,2017.0,False,Procedural,True,True
+2017OPA-0550,15858-34416--1-2115-303,G1,Force - Reporting,Suspension Without Pay,3.0,Sustained,2017-05-25,2017.0,False,Use of force,True,True
+2015OPA-0358,4237-10942--1-452-1749,M1,Investigations and Reports,Suspension Without Pay,3.0,Sustained,2015-03-16,2015.0,False,Procedural,True,True
+2018OPA-1120,37516-62707-40258-467-17638,F2,Professionalism,Suspension Without Pay,3.0,Sustained,2018-11-19,2018.0,False,Professionalism,True,True
+2016OPA-1519,13894-30820--1-1227-731,S1,Conformance to Law,Suspension Without Pay,3.0,Sustained,2016-12-22,2016.0,False,Integrity & law,True,True
+2017OPA-0972,17398-37300--1-188-1264,J1,Force - Reporting,Oral Reprimand,1.0,Sustained,2017-09-18,2017.0,False,Use of force,True,True
+2015OPA-1645,8409-20051-10032-794-6436,O1,"Training, Qualification and Certification",Oral Reprimand,1.0,Sustained,2015-11-10,2015.0,False,Procedural,True,True
+OPA2014-0216,314-451-311-1181-271,S2,Force - Use,Termination,4.0,Sustained,2014-06-22,2014.0,False,Use of force,True,True
+2017OPA-0708,16467-35535-19208-8046-12009,C1,Bias-free Policing,Written Reprimand,2.0,Sustained,2017-06-29,2017.0,False,Bias & stops,True,True
+2017OPA-0990,17485-37466-20521-2153-13054,G2,Search and Seizure,Written Reprimand,2.0,Sustained,2017-05-13,2017.0,False,Bias & stops,True,True
+2018OPA-0928,34456-59096--1-2419-1293,U3,Conformance to Law,Suspension Without Pay,3.0,Sustained,2018-08-11,2018.0,False,Integrity & law,True,True
+2017OPA-0550,15858-34416--1-2115-2398,G1,Force - Reporting,Suspension Without Pay,3.0,Sustained,2017-05-25,2017.0,False,Use of force,True,True
+2017OPA-1230,18439-39220-21442-939-9851,U2,Force - Reporting,Oral Reprimand,1.0,Sustained,2017-10-31,2017.0,False,Use of force,True,True
+2017OPA-0142,14438-32161-17011-1681-10874,C1,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2017-02-08,2017.0,False,Procedural,True,True
+2017OPA-0142,14438-32161-17282-1681-9851,C1,Video and Audio Recording,Oral Reprimand,1.0,Sustained,2017-02-08,2017.0,False,Procedural,True,True
+2015OPA-1635,8387-20018--1-1543-2398,G3,Video and Audio Recording,Written Reprimand,2.0,Sustained,2015-05-14,2015.0,False,Procedural,True,True
