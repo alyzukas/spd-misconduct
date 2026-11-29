@@ -82,8 +82,26 @@ spd-misconduct/
 
 ---
 
-## Key Insights
-( to be finalized after analysis )
+## Methods 
+### 1. Data preparation (`SPD-Misconduct-Data-Prep.ipynb`)
+- Loaded the OPA complaints file. Each raw row was one allegation, against one officer, in one complaint. `File Number` identifies a case.
+- Renamed key columns (`File Number` to `Case_Number`, `Unique Id` to `Allegation_ID`, Incident Beat to Beat, `Finding` to `Confirmation`).
+- Kept only confirmed allegations (sustained). An allegation is an accusation; it is only confirmed misconduct once OPA **sustains** it.
+- Assigned a severity level from the discipline imposed (table below).
+- Grouped allegations into categories (table below).
+- Cleaned dates. 1900-01-01 is OPA's "no date" placeholder and is set to missing. A Year column is added.
+- Flagged mappable rows and removed allegations with not correct location input (`-`, `X`, and `XX` in Beat mean no location).
+- Filtered to 2014–2018 for mapping (see Limitations) and drop beats not on the map.
+
+
+#### Misconduct Category 
+| Category | OPA allegation types included |
+| --- | --- |
+| Use of Force | All `Force` allegations (use, de-escalation, reporting, investigation) 
+| Bias & Stops | Bias-free policing; stops, detentions and arrests; search and seizure; tickets and traffic
+| Integrity & Law | Conformance to law; integrity and ethics; retaliation; alcohol; off-duty conduct; self-reporting
+| Professionalism | Professionalism; courtesy; discretion and authority; duty to provide identification
+| Procedular | Everything else (video/audio recording, training, investigations and reports, vehicle operation, etc.)
 
 ---
 
