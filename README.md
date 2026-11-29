@@ -12,7 +12,7 @@ Instead of mapping crime committed by the public, the bulletin turns the lens on
 ### **Research Questions**
 | Question | How it was answered |
 | --- | --- |
-| Where is confirmed SPD misconduct happening? | Sustained allegations mapped by police beat; <br> beats shaded by number of cases; top 5 beats boxed and zoomed | 
+| Where is confirmed SPD misconduct happening? | Sustained allegations mapped by police beat. <br> Beats shaded by number of cases; top 5 beats boxed and zoomed | 
 | What was the misconduct? | ~40 OPA allegation types grouped into 5 categories (see Methods)| 
 | How severe was it? | A 0–4 severity scale based on the discipline the officer received| 
 | Why might it cluster there? | Neighborhood context for each beat; discussion of police activity <br> levels and multi-officer incidents | 
@@ -118,9 +118,9 @@ A severity scale was built based on the documented discipline recieved.
 
 
 ### 2. Bulletin Build (`SPD-Misconduct-Crime-Bulletin.ipynb`) 
-1. **Beat summary**: Allegations were cross-tabulated by beat and category; unique cases were counted per beat.
+1. **Beat summary**: Allegations were cross-tabulated by beat and category. Unique cases were counted per beat.
 2. **Join to the beat map**: Counts were joined to SPD beat polygons on the beat code. Harbor beats (H1–H3) and beat 99 were excluded.
-3. **Neighborhood names**: Each beat was overlaid with the Neighborhood Map Atlas; every neighborhood covering ≥5% of the beat was listed.
+3. **Neighborhood names**: Each beat was overlaid with the Neighborhood Map Atlas. Every neighborhood covering greater than 5% of the beat was listed.
 4. **Point placement**: OPA records location only to the beat, so each allegation was placed at a random point inside its beat (fixed random seed for reproducibility, 150 ft inset from beat edges).
 5. **Map Builds**: Beats were shaded by number of cases; dots were colored by severity. The top 5 beats by cases were boxed, numbered, and shown in zoom panels connected by callout arrows. All scales are accurate.
 6. **Charts and Table:** Chart 1: Allegations by category; Chart 2: Severity mix in each numbered beat; Table: Top-5-beats table.
