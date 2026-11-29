@@ -12,10 +12,11 @@ Instead of mapping crime committed by the public, the bulletin turns the lens on
 ### **Research Questions**
 | Question | How it was answered |
 | --- | --- |
-| Where is confirmed SPD misconduct happening? | Sustained allegations mapped by police beat; <br> beats shaded by number of cases; top 5 beats boxed and zoomed | 
-| b | ...enter title | 
-| b | ...enter title | 
-| 10 | ...enter title | 
+| Where is confirmed SPD misconduct happening? | Sustained allegations mapped by police beat; <br> 
+                                                  beats shaded by number of cases; top 5 beats boxed and zoomed | 
+| What was the misconduct? | ~40 OPA allegation types grouped into 5 categories (see Methods)| 
+| How severe was it? | A 0–4 severity scale based on the discipline the officer received| 
+| Why might it cluster there? | Neighborhood context for each beat; discussion of police activity levels and multi-officer incidents | 
 
 ---
 
