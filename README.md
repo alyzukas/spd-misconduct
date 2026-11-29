@@ -103,6 +103,18 @@ spd-misconduct/
 | Professionalism | Professionalism; courtesy; discretion and authority; duty to provide identification
 | Procedular | Everything else (video/audio recording, training, investigations and reports, vehicle operation, etc.)
 
+#### Severity Scale
+A severity scale was built based on the documented discipline recieved.
+
+| Level | Discipline |
+| --- | --- |
+| 0 | No discipline
+| 1 | Oral reprimand
+| 2 | Written reprimand
+| 3 | Suspension without pay / disciplinary transfer
+| 4 | Termination
+| - | Resigned or retired before discipline was decided, or not recorded (shown in gray)
+
 ---
 
 ## Visualizations
