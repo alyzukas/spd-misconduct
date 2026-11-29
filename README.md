@@ -123,12 +123,12 @@ A severity scale was built based on the documented discipline recieved.
 3. **Neighborhood names**: Each beat was overlaid with the Neighborhood Map Atlas. Every neighborhood covering greater than 5% of the beat was listed.
 4. **Point placement**: OPA records location only to the beat, so each allegation was placed at a random point inside its beat (fixed random seed for reproducibility, 150 ft inset from beat edges).
 5. **Map Builds**: Beats were shaded by number of cases; dots were colored by severity. The top 5 beats by cases were boxed, numbered, and shown in zoom panels connected by callout arrows. All scales are accurate.
-6. **Charts and Table:** Chart 1: Allegations by category; Chart 2: Severity mix in each numbered beat; Table: Top-5-beats table.
+6. **Charts and Table:** Chart 1: Allegations by category. Chart 2: Severity mix in each numbered beat. Table: Top-5-beats table.
 7. **Final Layout**: An HTML page embeded the figures and table, then it was printed to PDF.
 
 ##### Note: 
 - **Final unit of analysis** was the sustained allegation.
-- One case can contain several allegations (e.g., multiple officers in one incident), so the map shows one dot per allegation, while beat shading uses unique cases so a single large incident does not dominate.
+- One case can contain several allegations (ex: multiple officers in one incident), so the map shows one dot per allegation, while beat shading uses unique cases so a single large incident does not dominate.
 ---
 
 ## How to Run 
