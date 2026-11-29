@@ -104,8 +104,6 @@ spd-misconduct/
 | Procedular | Everything else (video/audio recording, training, investigations and reports, vehicle operation, etc.)
 
 #### Severity Scale
-A severity scale was built based on the documented discipline recieved.
-
 | Level | Discipline |
 | --- | --- |
 | 0 | No discipline
@@ -114,7 +112,17 @@ A severity scale was built based on the documented discipline recieved.
 | 3 | Suspension without pay / disciplinary transfer
 | 4 | Termination
 | - | Resigned or retired before discipline was decided, or not recorded (shown in gray)
+A severity scale was built based on the documented discipline recieved.
 
+
+### Bulletin Build (`SPD-Misconduct-Crime-Bulletin.ipynb`) 
+1. **Beat summary**: Allegations were cross-tabulated by beat and category; unique cases were counted per beat.
+2. **Join to the beat map**: Counts were joined to SPD beat polygons on the beat code. Harbor beats (H1–H3) and beat 99 were excluded.
+3. **Neighborhood names**: Each beat was overlaid with the Neighborhood Map Atlas; every neighborhood covering ≥5% of the beat was listed.
+4. **Point placement**: OPA records location only to the beat, so each allegation was placed at a random point inside its beat (fixed random seed for reproducibility, 150 ft inset from beat edges).
+5. **Map Builds**: Beats were shaded by number of cases; dots were colored by severity. The top 5 beats by cases were boxed, numbered, and shown in zoom panels connected by callout arrows. All scales are accurate.
+6. **Charts and Table:** Chart 1: Allegations by category; Chart 2: Severity mix in each numbered beat; Table: Top-5-beats table.
+7. **Final Layout**: An HTML page embeded the figures and table, then it was printed to PDF.
 ---
 
 ## Visualizations
