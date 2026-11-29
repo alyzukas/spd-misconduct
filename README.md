@@ -71,10 +71,13 @@ spd-misconduct/
 
 ## Data Sources
 
-| Dataset | Source | Used For |
-| --- | --- | --- |
-| SPD Crime Data | [data.seattle.gov](https://data.seattle.gov/) | Seattle incident-level crime trands |
-
+| Dataset | Source | Used | Link |
+| --- | --- | --- | --- |
+| Office of Police Accountability Complaints | City of Seattle Open Data | Misconduct allegations, findings, discipline, and incident beat| https://data.seattle.gov/Public-Safety/Office-of-Police-Accountability-Complaints/hyay-5x7b/about_data |
+| `spd_beats.geojson` | Seattle Police Department Beats (current) | [SPD Beats](https://www.google.com/url?q=https%3A%2F%2Fdata-seattlecitygis.opendata.arcgis.com%2Fdatasets%2F93a2b23e9a6743e4b204e444c3798b66_0)
+| `neighborhoods.geojson` | Neighborhood Map Atlas GeoJSON file | [Seattle GIS Open Data](https://www.google.com/url?q=https%3A%2F%2Fdata-seattlecitygis.opendata.arcgis.com%2Fdatasets%2Fb4a142f592e94d39a3bf787f3c112c1d_0)
+| `census_blocks.geojson` | 2020 Census Block Groups with ACS data and Seattle neighborhoods | [Census Block Data](https://www.google.com/url?q=https%3A%2F%2Fcatalog.data.gov%2Fdataset%2F2020-census-block-groups-top-50-american-community-survey-data-with-seattle-neighborhoods%3Futm_source%3Dchatgpt.com)
+| `seattle_city.geojson` | Seattle outline with water removed taken from Seattle Flu GitHub repository| [seattle-geojson](https://github.com/seattleflu/seattle-geojson)
 - **Time Range** : XXXX - XXXX
 
 ---
