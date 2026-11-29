@@ -21,15 +21,15 @@ Instead of mapping crime committed by the public, the bulletin turns the lens on
 ## Key Findings 
 - OPA sustained 554 allegations of officer misconduct across 329 cases with a recorded location.
 
-- Five beats account for about 23% of all confirmed allegations: SODO (O1), Broadway/First Hill (E2), Central Business District/Pioneer Square (K1), Licton Springs/Haller Lake (N3), and Pike Market (M1).
+- Five beats account for about 23% of all confirmed allegations: SODO, Broadway/First Hill, Central Business District/Pioneer Square, Licton Springs/Haller Lake, and Pike Market.
 
 - SODO (Beat O1) had the most confirmed misconduct: 25 cases and 36 allegations.
   
 - Downtown is the main hot spot. Three neighboring beats (E2, K1, M1) together account for 48 cases and 75 allegations.
 
-- Procedural violations are the most common type (263 of 554 allegations), followed by use of force (121), professionalism (75), bias & stops (63), and integrity & law (32).
+- **Procedural** violations are the most common type (263 of 554 allegations), followed by **use of force**, **professionalism** (75), **bias & stops** (63), and **integrity & law** (32).
 
-- Use of force is rare in the busiest beats (7 of their 129 allegations) and is instead concentrated in a few beats driven by single incidents involving several officers. For example, Beat D3 recorded 2
+- Use of force is rare in the busiest beats (7 of their 129 allegations) and is instead concentrated in a few beats driven by single incidents involving several officers. For example: Beat D3 recorded 2.
 
 --- 
 ## Project Structure
