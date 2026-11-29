@@ -103,7 +103,10 @@ spd-misconduct/
 | Professionalism | Professionalism; courtesy; discretion and authority; duty to provide identification
 | Procedular | Everything else (video/audio recording, training, investigations and reports, vehicle operation, etc.)
 
+
 #### Severity Scale
+A severity scale was built based on the documented discipline recieved.
+
 | Level | Discipline |
 | --- | --- |
 | 0 | No discipline
@@ -112,10 +115,9 @@ spd-misconduct/
 | 3 | Suspension without pay / disciplinary transfer
 | 4 | Termination
 | - | Resigned or retired before discipline was decided, or not recorded (shown in gray)
-A severity scale was built based on the documented discipline recieved.
 
 
-### Bulletin Build (`SPD-Misconduct-Crime-Bulletin.ipynb`) 
+### 2. Bulletin Build (`SPD-Misconduct-Crime-Bulletin.ipynb`) 
 1. **Beat summary**: Allegations were cross-tabulated by beat and category; unique cases were counted per beat.
 2. **Join to the beat map**: Counts were joined to SPD beat polygons on the beat code. Harbor beats (H1–H3) and beat 99 were excluded.
 3. **Neighborhood names**: Each beat was overlaid with the Neighborhood Map Atlas; every neighborhood covering ≥5% of the beat was listed.
@@ -123,42 +125,45 @@ A severity scale was built based on the documented discipline recieved.
 5. **Map Builds**: Beats were shaded by number of cases; dots were colored by severity. The top 5 beats by cases were boxed, numbered, and shown in zoom panels connected by callout arrows. All scales are accurate.
 6. **Charts and Table:** Chart 1: Allegations by category; Chart 2: Severity mix in each numbered beat; Table: Top-5-beats table.
 7. **Final Layout**: An HTML page embeded the figures and table, then it was printed to PDF.
+
+##### Note: 
+- **Final unit of analysis** was the sustained allegation.
+- One case can contain several allegations (e.g., multiple officers in one incident), so the map shows one dot per allegation, while beat shading uses unique cases so a single large incident does not dominate.
 ---
 
-## Visualizations
-( to be updated after final visualizations have been built )
+## How to Run 
+The notebooks were built in Google Colab with files stored in Google Drive.
 
-| Number | Visualization | Questions it answers |
-| --- | --- | --- |
-| 1 | ...enter title | ... enter question |
-| b | ...enter title | ... enter question |
-| b | ...enter title | ... enter question |
-| 10 | ...enter title | ... enter question |
+1. Copy the repository folder into your Google Drive.
+2. Open code/SPD-Misconduct-Data-Prep.ipynb in Colab.
+      - Run the Drive mount cell first.
+      - Update the file paths at the top of the notebook to match your Drive folder.
+      - Run all cells. Outputs are written to cleaned-data/.
+3. Open code/SPD-Misconduct-Crime-Bulletin.ipynb in Colab.
+   - Mount Drive, update paths, and run all cells.
+   - Figures are written to figures/ and the bulletin HTML is generated.
+4. Open the generated HTML in Chrome → Print → Save as PDF, Landscape, Margins: None, Background graphics on.
 
-
-
+#### Requirements
+pandas, geopandas, numpy, matplotlib, matplotlib-scalebar, shapely 
 
 ---
 
+## Limitations
+- **Location is only recorded to the police beat**. Dots are placed randomly within their beat and do not represent addresses.
+- **Most cases after 2018 have no recorded location (no beat)**. Of ~1,000 confirmed cases in the full dataset, only about one-third include a beat, and nearly all of those are from 2014–2018. Maps therefore cover 2014–2018; a drop in mapped cases after 2018 reflects missing location data, not less misconduct.
+- **Counts are not adjusted for police activity**. Busier beats (especially downtown) have more police–public contact, so higher counts there are partly expected.
+- **Allegation counts can be inflated by single incidents involving several officers**. Case counts are shown alongside allegation counts for this reason.
+- **Severity reflects discipline imposed, not an independent rating of how serious the incident was**. Officers who resigned or retired before discipline was decided have no severity level.
+- The data does not identify officers or link complaints to specific 911 calls.
+
+---
 ## Tools & Technologies
 
-- Python (pandas, NumPy, matplotlib, seaborn, plotly)
+- Python (pandas, GeoPandas, NumPy, matplotlib, shapely, plotly, altair)
 - ArcGIS Pro
 - Google Colab / Jupyter Notebook
 - GitHub & GitHub Pages
-- ... add other tools
-  
----
-
-## Assumptions & Limitations
-
-- ...
-
----
-
-## Authors
-
-- **Alyssa Zukas** — [alyzukas@seattleu.edu](mailto:alyzukas@seattleu.edu)
 
 ---
 
@@ -170,9 +175,8 @@ This project is licensed under the **MIT License** – see the [LICENSE](LICENSE
 
 ## Acknowledgements
 
-- 
+- City of Seattle Office of Police Accountability and Seattle GIS for open data.
 - Seattle University – *CRJS 5240: Crime Mapping (Fall 2026)*
 - GitHub Repository: famulare [seattle-geojson](https://github.com/seattleflu/seattle-geojson/tree/master)
-- Seattle Police Department and ...
-- U.S. Census Bureau
+- Bulletin design inspired by crime analysis bulletins from the Scottsdale, Walnut/Diamond Bar, and North Richmond police departments.
 
