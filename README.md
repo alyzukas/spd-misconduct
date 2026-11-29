@@ -1,23 +1,21 @@
 # Confirmed SPD Officer Misconduct in Seattle: <br> A Hotspot Crime Bulletin (2014–2018)
-- **Author**: Alyssa Zukas
-- **Deliverable**: One-page public crime bulletin ([analysis/CRJS5240-CrimeBulletin.pdf](https://github.com/alyzukas/spd-misconduct/blob/main/analysis/CRJS5240-CrimeBulletin.pdf))
+**Author**: Alyssa Zukas <br>
+**Deliverable**: One-page public crime bulletin ([analysis/CRJS5240-CrimeBulletin.pdf](https://github.com/alyzukas/spd-misconduct/blob/main/analysis/CRJS5240-CrimeBulletin.pdf))
 
 ## Project Overview
+This project maps sustained (confirmed) misconduct allegations against Seattle Police Department (SPD) officers to show where confirmed misconduct occurred, what kind of misconduct it was, and how severely officers were disciplined.
 
-This project uses data visualization and ... to tell one story about ... 
-
-
-- **Objective**: 
-  - ( insert )
+Instead of mapping crime committed by the public, the bulletin turns the lens on police conduct, using Seattle Office of Police Accountability (OPA) complaint records joined to SPD police beats. 
   
 - **Domain**: Data Visualization / Public Safety / Urban Analytics / Social Justice
   
-- **Key Techniques:**
-  - Exploratory data analysis (EDA) in Python
-  - Data cleaning, filtering, and merging across multiple sources
-  - Time-series, geographic, and comparative visualizations
-  - Design justification grounded in perception and visualization theory
-  - ( insert ARC GIS techniques used )
+- **Research Questions**
+| Question | How it was answered |
+| --- | --- |
+| Where is confirmed SPD misconduct happening? | Sustained allegations mapped by police beat; beats shaded by number of cases; top 5 beats boxed and zoomed | 
+| b | ...enter title | 
+| b | ...enter title | 
+| 10 | ...enter title | 
 
 ---
 
