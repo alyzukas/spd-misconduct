@@ -25,22 +25,30 @@ This project uses data visualization and ... to tell one story about ...
 spd-misconduct/
 │
 ├── data/
-│   ├── 
-│   └── 
+│   ├── census_block.geojson
+│   └── neighborhoods.geojson
+│   └── seattle_city.geojson
+│   └── spds_beats.geojson
+│   └── opa_complaints.csv
 │
 ├── code/
-│   ├── SPD-Misconduct-EDA.ipynb         # SPD misconduct data imports, cleaning and EDA
-│   └── SPD-Misconduct-Analysis.ipynb    # SPD misconduct Interactive Map 
+│   ├── SPD-Misconduct-Data-Prep.ipynb         # SPD Misconduct data imports, cleaning and EDA
+│   └── SPD-Misconduct-Crime-Bulletin.ipynb    # SPD Misconduct Crime Bulletin Build - layers, tables, charts, maps, final bulletin overlay
 │
+├── cleaned-data/
+│   └── opa_confirmed_allegations.csv
+│   └── opa_mappable_allegations.csv
+│   └── top_beats_table.csv                            
+│               
 ├── figures/
-│   └──                                  # Exported map layouts from ArcGIS
+│   └── chart1_type.png
+│   └── chart2_severity.png
+│   └── main_map.png
+│   └── overview_map.png
 │
-├── docs/                           
-│   ├── [ .html ]
-│   └── 
 │
-├── reports/
-│   ├──                              # Final Crime Bulletin
+├── analysis/
+│   ├── CRJS5240-CrimeBulletin.pdf    # PDF Download of final crime bulletin
 │   └── 
 │
 ├── README.md                        # Project overview, data sources, usage
