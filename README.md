@@ -142,7 +142,7 @@ The notebooks were built in Google Colab with files stored in Google Drive.
 3. Open code/SPD-Misconduct-Crime-Bulletin.ipynb in Colab.
    - Mount Drive, update paths, and run all cells.
    - Figures are written to figures/ and the bulletin HTML is generated.
-4. Open the generated HTML in Chrome → Print → Save as PDF, Landscape, Margins: None, Background graphics on.
+4. Open the generated HTML in Chrome -> Print -> Save as PDF, Landscape, Margins: None, Background graphics on.
 
 #### Requirements
 pandas, geopandas, numpy, matplotlib, matplotlib-scalebar, shapely 
