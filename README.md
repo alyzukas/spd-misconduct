@@ -9,7 +9,7 @@ Instead of mapping crime committed by the public, the bulletin turns the lens on
   
 - **Domain**: Data Visualization / Public Safety / Urban Analytics / Social Justice
   
-- **Research Questions**
+### **Research Questions**
 | Question | How it was answered |
 | --- | --- |
 | Where is confirmed SPD misconduct happening? | Sustained allegations mapped by police beat; beats shaded by number of cases; top 5 beats boxed and zoomed | 
