@@ -15,40 +15,53 @@ Instead of mapping crime committed by the public, the bulletin turns the lens on
 | Where is confirmed SPD misconduct happening? | Sustained allegations mapped by police beat; <br> beats shaded by number of cases; top 5 beats boxed and zoomed | 
 | What was the misconduct? | ~40 OPA allegation types grouped into 5 categories (see Methods)| 
 | How severe was it? | A 0–4 severity scale based on the discipline the officer received| 
-| Why might it cluster there? | Neighborhood context for each beat; discussion of police activity levels and multi-officer incidents | 
+| Why might it cluster there? | Neighborhood context for each beat; discussion of police activity <br> levels and multi-officer incidents | 
 
 ---
+## Key Findings 
+- OPA sustained 554 allegations of officer misconduct across 329 cases with a recorded location.
 
+- Five beats account for about 23% of all confirmed allegations: SODO (O1), Broadway/First Hill (E2), Central Business District/Pioneer Square (K1), Licton Springs/Haller Lake (N3), and Pike Market (M1).
+
+- SODO (Beat O1) had the most confirmed misconduct: 25 cases and 36 allegations.
+  
+- Downtown is the main hot spot. Three neighboring beats (E2, K1, M1) together account for 48 cases and 75 allegations.
+
+- Procedural violations are the most common type (263 of 554 allegations), followed by use of force (121), professionalism (75), bias & stops (63), and integrity & law (32).
+
+- Use of force is rare in the busiest beats (7 of their 129 allegations) and is instead concentrated in a few beats driven by single incidents involving several officers. For example, Beat D3 recorded 2
+
+--- 
 ## Project Structure
 
 ```
 spd-misconduct/
 │
-├── data/
-│   ├── census_block.geojson
-│   └── neighborhoods.geojson
-│   └── seattle_city.geojson
-│   └── spds_beats.geojson
-│   └── opa_complaints.csv
+├── data/                                  # Raw downloads (unchanged)
+│   ├── census_block.geojson                  # 2020 Census block groups 
+│   └── neighborhoods.geojson                 # Neighborhood Map Atlas 
+│   └── seattle_city.geojson                  # Seattle city outline (water removed)
+│   └── spds_beats.geojson                    # SPD police beats (current)
+│   └── opa_complaints.csv                    # OPA complaints (all records)
 │
 ├── code/
 │   ├── SPD-Misconduct-Data-Prep.ipynb         # SPD Misconduct data imports, cleaning and EDA
-│   └── SPD-Misconduct-Crime-Bulletin.ipynb    # SPD Misconduct Crime Bulletin Build - layers, tables, charts, maps, final bulletin overlay
+│   └── SPD-Misconduct-Crime-Bulletin.ipynb    # Bulletin Build: layers, tables, charts, maps, final bulletin overlay
 │
-├── cleaned-data/
-│   └── opa_confirmed_allegations.csv
-│   └── opa_mappable_allegations.csv
-│   └── top_beats_table.csv                            
+├── cleaned-data/                          # Outputs of the Data Prep 
+│   └── opa_confirmed_allegations.csv          # All sustained allegations, all years
+│   └── opa_mappable_allegations.csv           # Sustained allegations with a beat (used for maps)
+│   └── top_beats_table.csv                    # Top 5 beats summary table (bulletin table)               
 │               
-├── figures/
-│   └── chart1_type.png
-│   └── chart2_severity.png
-│   └── main_map.png
-│   └── overview_map.png
+├── figures/                              # Images outputted from Bulletin Build 
+│   └── chart1_type.png                        # Allegations by misconduct type
+│   └── chart2_severity.png                    # Discipline severity in each numbered beat
+│   └── main_map.png                           # Citywide map with point data
+│   └── overview_map.png                       # Citywide map with point data, zoom panels, and arrows
 │
 │
 ├── analysis/
-│   ├── CRJS5240-CrimeBulletin.pdf            # PDF Download of final crime bulletin
+│   ├── CRJS5240-CrimeBulletin.pdf            # PDF Download of Final 1-page Crime Bulletin
 │   └── 
 │
 ├── README.md                                # Project overview, data sources, usage
