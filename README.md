@@ -1,4 +1,4 @@
-# Confirmed SPD Officer Misconduct in Seattle: A Hotspot Crime Bulletin (2014–2018)
+# Confirmed SPD Officer Misconduct in Seattle: <br> A Hotspot Crime Bulletin (2014–2018)
 - **Author**: Alyssa Zukas
 - **Deliverable**: One-page public crime bulletin ([analysis/CRJS5240-CrimeBulletin.pdf](https://github.com/alyzukas/spd-misconduct/blob/main/analysis/CRJS5240-CrimeBulletin.pdf))
 
