@@ -48,10 +48,10 @@ spd-misconduct/
 │
 │
 ├── analysis/
-│   ├── CRJS5240-CrimeBulletin.pdf    # PDF Download of final crime bulletin
+│   ├── CRJS5240-CrimeBulletin.pdf            # PDF Download of final crime bulletin
 │   └── 
 │
-├── README.md                        # Project overview, data sources, usage
+├── README.md                                # Project overview, data sources, usage
 └── .gitignore
 ```
 ---
