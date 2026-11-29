@@ -1,0 +1,6 @@
+Box,Beat,Neighborhoods,Cases,Allegations,Force allegations,Most common type
+1,O1,SODO,25,36,1,Procedural
+2,E2,"Broadway, First Hill",19,31,0,Procedural
+3,K1,"Central Business District, Pioneer Square",17,26,1,Procedural
+4,N3,"Licton Springs, Haller Lake",13,18,3,Procedural
+5,M1,"Pike-Market, Central Business District",12,18,2,Procedural
